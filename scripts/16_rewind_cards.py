@@ -95,7 +95,7 @@ AWARDS = [  # title, key, hero format, caption, runner-up format, colours (bg, f
      ("#c81e2b", "#ffffff", "#ff7a7a"), "line"),
 ]
 TOTAL = len(AWARDS) + 2  # headline + awards + closing card
-REPO_URL = "github.com/YOUR-USERNAME/dubai-metro-ridership"  # set this to the real repo before posting
+REPO_URL = "github.com/GokulSajeevan/dubai-metro-ridership"
 
 
 def save(fig, name):

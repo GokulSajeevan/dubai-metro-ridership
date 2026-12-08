@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 P = ROOT / "data" / "processed" / "2026"
 N = json.loads((ROOT / "output" / "rewind_2026_numbers.json").read_text(encoding="utf-8"))
 O, T = N["official"], N["tap"]
-REPO_URL = "github.com/YOUR-USERNAME/dubai-metro-ridership"  # set this to the real repo before publishing
+REPO_URL = "github.com/GokulSajeevan/dubai-metro-ridership"
 # Tap data still uses older station names; paired by line and volume in scripts/14_august_check.py (not an official list)
 NOW = {"Al Khail": "Al Fardan Exchange", "Etisalat": "Etisalat by e&", "GGICO": "Al Garhoud",
        "Jabal Ali": "National Paints", "Mashreq": "Insurance Market", "UAE Exchange": "Life Pharmacy"}
