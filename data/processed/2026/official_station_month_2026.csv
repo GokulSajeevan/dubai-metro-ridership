@@ -1,0 +1,425 @@
+station,month,riders
+ADCB,1,926751
+ADCB,2,846411
+ADCB,3,770377
+ADCB,4,724186
+ADCB,5,710649
+ADCB,6,714582
+ADCB,7,734488
+ADCB,8,724698
+Abu Baker Al Siddique,1,598433
+Abu Baker Al Siddique,2,555995
+Abu Baker Al Siddique,3,511777
+Abu Baker Al Siddique,4,491778
+Abu Baker Al Siddique,5,505465
+Abu Baker Al Siddique,6,471234
+Abu Baker Al Siddique,7,499948
+Abu Baker Al Siddique,8,480180
+Abu Hail,1,343171
+Abu Hail,2,319184
+Abu Hail,3,286745
+Abu Hail,4,287374
+Abu Hail,5,290912
+Abu Hail,6,284348
+Abu Hail,7,294907
+Abu Hail,8,283859
+Airport Terminal 1,1,329687
+Airport Terminal 1,2,301087
+Airport Terminal 1,3,131690
+Airport Terminal 1,4,145708
+Airport Terminal 1,5,167525
+Airport Terminal 1,6,205712
+Airport Terminal 1,7,224482
+Airport Terminal 1,8,218095
+Airport Terminal 3,1,188595
+Airport Terminal 3,2,174874
+Airport Terminal 3,3,140503
+Airport Terminal 3,4,141797
+Airport Terminal 3,5,147059
+Airport Terminal 3,6,168791
+Airport Terminal 3,7,165033
+Airport Terminal 3,8,157138
+Al Fardan Exchange,1,189599
+Al Fardan Exchange,2,173184
+Al Fardan Exchange,3,100825
+Al Fardan Exchange,4,117106
+Al Fardan Exchange,5,104108
+Al Fardan Exchange,6,122094
+Al Fardan Exchange,7,117141
+Al Fardan Exchange,8,107474
+Al Furjan,1,169907
+Al Furjan,2,156810
+Al Furjan,3,120493
+Al Furjan,4,129901
+Al Furjan,5,123965
+Al Furjan,6,136612
+Al Furjan,7,134678
+Al Furjan,8,129954
+Al Garhoud,1,329843
+Al Garhoud,2,320453
+Al Garhoud,3,251651
+Al Garhoud,4,271808
+Al Garhoud,5,229308
+Al Garhoud,6,270194
+Al Garhoud,7,270667
+Al Garhoud,8,249875
+Al Ghubaiba,1,653947
+Al Ghubaiba,2,591440
+Al Ghubaiba,3,554436
+Al Ghubaiba,4,495844
+Al Ghubaiba,5,515452
+Al Ghubaiba,6,479421
+Al Ghubaiba,7,502455
+Al Ghubaiba,8,506414
+Al Jadaf,1,173477
+Al Jadaf,2,160457
+Al Jadaf,3,127305
+Al Jadaf,4,130744
+Al Jadaf,5,145087
+Al Jadaf,6,130663
+Al Jadaf,7,132871
+Al Jadaf,8,128166
+Al Nahda,1,351471
+Al Nahda,2,326387
+Al Nahda,3,272585
+Al Nahda,4,283588
+Al Nahda,5,266286
+Al Nahda,6,280007
+Al Nahda,7,281542
+Al Nahda,8,271286
+Al Qiyadah,1,330400
+Al Qiyadah,2,304536
+Al Qiyadah,3,260806
+Al Qiyadah,4,258741
+Al Qiyadah,5,289132
+Al Qiyadah,6,243674
+Al Qiyadah,7,250423
+Al Qiyadah,8,240086
+Al Qusais,1,249163
+Al Qusais,2,229717
+Al Qusais,3,188570
+Al Qusais,4,203946
+Al Qusais,5,215035
+Al Qusais,6,202323
+Al Qusais,7,202214
+Al Qusais,8,190587
+Al Ras,1,254697
+Al Ras,2,233575
+Al Ras,3,179323
+Al Ras,4,176027
+Al Ras,5,163761
+Al Ras,6,182740
+Al Ras,7,187752
+Al Ras,8,178869
+Al Rigga,1,1247662
+Al Rigga,2,1157999
+Al Rigga,3,1043207
+Al Rigga,4,1007909
+Al Rigga,5,925870
+Al Rigga,6,1023336
+Al Rigga,7,1073757
+Al Rigga,8,1045184
+Baniyas Square,1,766441
+Baniyas Square,2,702029
+Baniyas Square,3,615078
+Baniyas Square,4,578834
+Baniyas Square,5,581591
+Baniyas Square,6,564797
+Baniyas Square,7,602052
+Baniyas Square,8,590645
+Burj Khalifa/ Dubai Mall,1,1043155
+Burj Khalifa/ Dubai Mall,2,972419
+Burj Khalifa/ Dubai Mall,3,599449
+Burj Khalifa/ Dubai Mall,4,623711
+Burj Khalifa/ Dubai Mall,5,611316
+Burj Khalifa/ Dubai Mall,6,644083
+Burj Khalifa/ Dubai Mall,7,669407
+Burj Khalifa/ Dubai Mall,8,668738
+Burjuman,1,1643172
+Burjuman,2,1523745
+Burjuman,3,1316044
+Burjuman,4,1291086
+Burjuman,5,1308578
+Burjuman,6,1327182
+Burjuman,7,1406907
+Burjuman,8,1381983
+Business Bay,1,1017442
+Business Bay,2,959578
+Business Bay,3,736613
+Business Bay,4,779456
+Business Bay,5,770916
+Business Bay,6,768251
+Business Bay,7,790745
+Business Bay,8,745866
+Centrepoint,1,739291
+Centrepoint,2,667038
+Centrepoint,3,532101
+Centrepoint,4,582472
+Centrepoint,5,595682
+Centrepoint,6,584568
+Centrepoint,7,563748
+Centrepoint,8,529686
+City Centre Deira,1,807258
+City Centre Deira,2,729886
+City Centre Deira,3,614333
+City Centre Deira,4,612931
+City Centre Deira,5,592107
+City Centre Deira,6,614807
+City Centre Deira,7,647800
+City Centre Deira,8,636036
+Creek,1,151399
+Creek,2,131629
+Creek,3,101126
+Creek,4,100026
+Creek,5,103906
+Creek,6,86881
+Creek,7,87437
+Creek,8,86333
+DMCC,1,893875
+DMCC,2,808683
+DMCC,3,554152
+DMCC,4,557930
+DMCC,5,605292
+DMCC,6,587993
+DMCC,7,587878
+DMCC,8,562784
+Danube,1,249396
+Danube,2,227739
+Danube,3,268967
+Danube,4,205862
+Danube,5,257659
+Danube,6,206776
+Danube,7,210599
+Danube,8,219449
+Discovery Gardens,1,152223
+Discovery Gardens,2,140559
+Discovery Gardens,3,118989
+Discovery Gardens,4,119884
+Discovery Gardens,5,115622
+Discovery Gardens,6,125969
+Discovery Gardens,7,127099
+Discovery Gardens,8,122682
+Dubai Airport Free Zone,1,463720
+Dubai Airport Free Zone,2,428222
+Dubai Airport Free Zone,3,363025
+Dubai Airport Free Zone,4,374091
+Dubai Airport Free Zone,5,366914
+Dubai Airport Free Zone,6,378869
+Dubai Airport Free Zone,7,375995
+Dubai Airport Free Zone,8,356736
+Dubai Healthcare City,1,210413
+Dubai Healthcare City,2,202491
+Dubai Healthcare City,3,158377
+Dubai Healthcare City,4,170922
+Dubai Healthcare City,5,166376
+Dubai Healthcare City,6,170318
+Dubai Healthcare City,7,175640
+Dubai Healthcare City,8,164716
+Dubai Internet City,1,914400
+Dubai Internet City,2,847573
+Dubai Internet City,3,569416
+Dubai Internet City,4,588178
+Dubai Internet City,5,583336
+Dubai Internet City,6,618467
+Dubai Internet City,7,620236
+Dubai Internet City,8,594535
+Dubai Investment Park,1,369472
+Dubai Investment Park,2,343835
+Dubai Investment Park,3,316796
+Dubai Investment Park,4,301555
+Dubai Investment Park,5,249342
+Dubai Investment Park,6,295598
+Dubai Investment Park,7,303850
+Dubai Investment Park,8,304268
+EXPO,1,245200
+EXPO,2,229617
+EXPO,3,105074
+EXPO,4,112436
+EXPO,5,89232
+EXPO,6,114616
+EXPO,7,120499
+EXPO,8,120161
+Emirates,1,307375
+Emirates,2,295910
+Emirates,3,215142
+Emirates,4,256599
+Emirates,5,219510
+Emirates,6,255718
+Emirates,7,262800
+Emirates,8,244765
+Emirates Towers,1,584346
+Emirates Towers,2,537285
+Emirates Towers,3,368023
+Emirates Towers,4,372868
+Emirates Towers,5,365195
+Emirates Towers,6,398194
+Emirates Towers,7,415855
+Emirates Towers,8,396839
+Energy,1,59523
+Energy,2,56453
+Energy,3,40754
+Energy,4,34211
+Energy,5,38456
+Energy,6,38676
+Energy,7,41211
+Energy,8,44066
+Equiti,1,467450
+Equiti,2,437301
+Equiti,3,367675
+Equiti,4,377423
+Equiti,5,306365
+Equiti,6,369565
+Equiti,7,377156
+Equiti,8,359643
+Etisalat by e&,1,366376
+Etisalat by e&,2,333164
+Etisalat by e&,3,319264
+Etisalat by e&,4,306872
+Etisalat by e&,5,324173
+Etisalat by e&,6,308251
+Etisalat by e&,7,317059
+Etisalat by e&,8,308875
+Financial Centre,1,459005
+Financial Centre,2,422727
+Financial Centre,3,280236
+Financial Centre,4,299923
+Financial Centre,5,301652
+Financial Centre,6,326695
+Financial Centre,7,334007
+Financial Centre,8,312890
+Gold Souq,1,429749
+Gold Souq,2,393352
+Gold Souq,3,344617
+Gold Souq,4,321354
+Gold Souq,5,316048
+Gold Souq,6,316851
+Gold Souq,7,334252
+Gold Souq,8,328982
+Ibn Battuta,1,317125
+Ibn Battuta,2,273309
+Ibn Battuta,3,239589
+Ibn Battuta,4,198099
+Ibn Battuta,5,263476
+Ibn Battuta,6,219534
+Ibn Battuta,7,231257
+Ibn Battuta,8,251700
+Insurance Market,1,507712
+Insurance Market,2,476757
+Insurance Market,3,363924
+Insurance Market,4,372055
+Insurance Market,5,335380
+Insurance Market,6,375128
+Insurance Market,7,389767
+Insurance Market,8,380596
+Jumeirah Golf Estates,1,39653
+Jumeirah Golf Estates,2,36236
+Jumeirah Golf Estates,3,29200
+Jumeirah Golf Estates,4,29187
+Jumeirah Golf Estates,5,24628
+Jumeirah Golf Estates,6,30002
+Jumeirah Golf Estates,7,30067
+Jumeirah Golf Estates,8,28510
+Life Pharmacy,1,223117
+Life Pharmacy,2,218783
+Life Pharmacy,3,159323
+Life Pharmacy,4,185749
+Life Pharmacy,5,147842
+Life Pharmacy,6,189471
+Life Pharmacy,7,206725
+Life Pharmacy,8,191946
+Mall of the Emirates,1,1056608
+Mall of the Emirates,2,970112
+Mall of the Emirates,3,842577
+Mall of the Emirates,4,764230
+Mall of the Emirates,5,790241
+Mall of the Emirates,6,765933
+Mall of the Emirates,7,783525
+Mall of the Emirates,8,772997
+Max,1,532342
+Max,2,487352
+Max,3,418941
+Max,4,406090
+Max,5,428996
+Max,6,406974
+Max,7,419830
+Max,8,403757
+National Paints,1,64794
+National Paints,2,60604
+National Paints,3,41276
+National Paints,4,45639
+National Paints,5,40827
+National Paints,6,48484
+National Paints,7,50345
+National Paints,8,46504
+ONPASSIVE,1,782002
+ONPASSIVE,2,722754
+ONPASSIVE,3,670266
+ONPASSIVE,4,636508
+ONPASSIVE,5,591107
+ONPASSIVE,6,615713
+ONPASSIVE,7,638465
+ONPASSIVE,8,625473
+Oud Metha,1,569486
+Oud Metha,2,545023
+Oud Metha,3,384924
+Oud Metha,4,372655
+Oud Metha,5,385144
+Oud Metha,6,427875
+Oud Metha,7,426369
+Oud Metha,8,419214
+Salah Al Din,1,636015
+Salah Al Din,2,586447
+Salah Al Din,3,529004
+Salah Al Din,4,509010
+Salah Al Din,5,495893
+Salah Al Din,6,513450
+Salah Al Din,7,540582
+Salah Al Din,8,535440
+Sharaf DG,1,957401
+Sharaf DG,2,878307
+Sharaf DG,3,773061
+Sharaf DG,4,743067
+Sharaf DG,5,727859
+Sharaf DG,6,772059
+Sharaf DG,7,806294
+Sharaf DG,8,791322
+Sobha Realty,1,612226
+Sobha Realty,2,569800
+Sobha Realty,3,382696
+Sobha Realty,4,393881
+Sobha Realty,5,375498
+Sobha Realty,6,427913
+Sobha Realty,7,438203
+Sobha Realty,8,418299
+Stadium,1,734252
+Stadium,2,676823
+Stadium,3,565924
+Stadium,4,584930
+Stadium,5,567718
+Stadium,6,569304
+Stadium,7,563820
+Stadium,8,537541
+The Gardens,1,319907
+The Gardens,2,300051
+The Gardens,3,246308
+The Gardens,4,260259
+The Gardens,5,308544
+The Gardens,6,262577
+The Gardens,7,266019
+The Gardens,8,252857
+Union,1,1287270
+Union,2,1161265
+Union,3,1063590
+Union,4,1004703
+Union,5,1027185
+Union,6,949824
+Union,7,989180
+Union,8,972578
+World Trade Centre,1,497408
+World Trade Centre,2,491019
+World Trade Centre,3,327034
+World Trade Centre,4,340501
+World Trade Centre,5,305186
+World Trade Centre,6,356014
+World Trade Centre,7,358291
+World Trade Centre,8,344078

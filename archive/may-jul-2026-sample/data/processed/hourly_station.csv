@@ -1,0 +1,2048 @@
+station,line,day_type,hour,checkins
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),0,2
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),4,4
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),5,58
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),6,115
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),7,172
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),8,177
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),9,106
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),10,64
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),11,61
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),12,52
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),13,58
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),14,38
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),15,35
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),16,44
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),17,60
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),18,72
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),19,79
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),20,61
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),21,41
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),22,53
+ADCB Metro Station,Red Metro Line,Weekday (Mon-Fri),23,14
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),0,1
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),5,7
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),6,19
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),7,28
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),8,43
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),9,35
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),10,31
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),11,30
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),12,32
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),13,29
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),14,34
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),15,34
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),16,44
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),17,41
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),18,41
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),19,46
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),20,40
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),21,51
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),22,46
+ADCB Metro Station,Red Metro Line,Weekend (Sat-Sun),23,22
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),4,2
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),5,42
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),6,98
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),7,121
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),8,118
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),9,83
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),10,54
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),11,43
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),12,38
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),13,28
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),14,34
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),15,34
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),16,35
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),17,63
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),18,74
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),19,73
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),20,44
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),21,45
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),22,32
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekday (Mon-Fri),23,11
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),5,1
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),6,12
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),7,14
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),8,31
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),9,26
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),10,29
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),11,19
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),12,15
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),13,32
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),14,22
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),15,22
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),16,22
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),17,24
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),18,37
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),19,39
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),20,25
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),21,26
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),22,17
+Abu Baker Al Siddique Metro Station,Green Metro Line,Weekend (Sat-Sun),23,6
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),0,2
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),4,1
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),5,18
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),6,24
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),7,71
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),8,68
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),9,54
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),10,37
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),11,28
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),12,32
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),13,28
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),14,30
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),15,30
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),16,24
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),17,51
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),18,59
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),19,47
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),20,35
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),21,28
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),22,23
+Abu Hail Metro Station,Green Metro Line,Weekday (Mon-Fri),23,5
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),5,6
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),6,5
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),7,8
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),8,18
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),9,14
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),10,16
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),11,6
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),12,8
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),13,12
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),14,14
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),15,14
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),16,12
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),17,11
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),18,17
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),19,19
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),20,14
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),21,8
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),22,10
+Abu Hail Metro Station,Green Metro Line,Weekend (Sat-Sun),23,4
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),4,6
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),5,23
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),6,18
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),7,21
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),8,22
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),9,11
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),10,15
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),11,28
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),12,20
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),13,11
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),14,20
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),15,40
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),16,42
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),17,32
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),18,40
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),19,26
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),20,15
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),21,13
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),22,27
+Airport Terminal 1 Metro Station,Red Metro Line,Weekday (Mon-Fri),23,5
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),5,1
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),6,5
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),7,9
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),8,8
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),9,7
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),10,3
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),11,8
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),12,12
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),13,12
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),14,9
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),15,20
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),16,16
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),17,10
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),18,11
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),19,13
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),20,12
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),21,20
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),22,17
+Airport Terminal 1 Metro Station,Red Metro Line,Weekend (Sat-Sun),23,3
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),4,5
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),5,21
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),6,39
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),7,31
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),8,30
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),9,19
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),10,11
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),11,15
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),12,11
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),13,29
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),14,26
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),15,35
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),16,19
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),17,32
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),18,27
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),19,17
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),20,12
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),21,9
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),22,14
+Airport Terminal 3 Metro Station,Red Metro Line,Weekday (Mon-Fri),23,6
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),4,2
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),5,4
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),6,8
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),7,14
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),8,11
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),9,11
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),10,4
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),11,2
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),12,6
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),13,11
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),14,15
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),15,2
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),16,4
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),17,6
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),18,13
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),19,10
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),20,6
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),21,6
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),22,11
+Airport Terminal 3 Metro Station,Red Metro Line,Weekend (Sat-Sun),23,4
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),4,2
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),5,12
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),6,17
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),7,56
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),8,72
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),9,28
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),10,12
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),11,10
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),12,10
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),13,13
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),14,7
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),15,8
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),16,9
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),17,22
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),18,23
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),19,15
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),20,16
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),21,7
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),22,5
+Al Furjan Metro Station,Red Metro Line,Weekday (Mon-Fri),23,1
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),4,1
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),5,1
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),6,5
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),7,5
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),8,10
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),9,13
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),10,9
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),11,12
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),12,7
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),13,8
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),14,2
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),15,4
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),16,10
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),17,9
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),18,5
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),19,5
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),20,4
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),21,4
+Al Furjan Metro Station,Red Metro Line,Weekend (Sat-Sun),22,7
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),0,1
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),4,1
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),5,41
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),6,62
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),7,91
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),8,103
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),9,71
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),10,38
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),11,46
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),12,38
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),13,32
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),14,29
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),15,31
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),16,46
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),17,65
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),18,79
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),19,62
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),20,58
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),21,65
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),22,45
+Al Ghubaiba Metro Station,Green Metro Line,Weekday (Mon-Fri),23,16
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),5,6
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),6,9
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),7,19
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),8,17
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),9,27
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),10,24
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),11,16
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),12,21
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),13,27
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),14,18
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),15,19
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),16,33
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),17,27
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),18,48
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),19,39
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),20,42
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),21,44
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),22,38
+Al Ghubaiba Metro Station,Green Metro Line,Weekend (Sat-Sun),23,13
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),0,1
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),5,3
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),6,17
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),7,12
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),8,26
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),9,10
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),10,6
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),11,14
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),12,6
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),13,11
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),14,12
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),15,19
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),16,22
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),17,33
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),18,25
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),19,25
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),20,29
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),21,16
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),22,25
+Al Jadaf Metro Station,Green Metro Line,Weekday (Mon-Fri),23,9
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),8,6
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),9,7
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),10,4
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),11,4
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),12,4
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),13,5
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),14,3
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),15,12
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),16,11
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),17,16
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),18,9
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),19,15
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),20,13
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),21,11
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),22,6
+Al Jadaf Metro Station,Green Metro Line,Weekend (Sat-Sun),23,4
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),4,2
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),5,3
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),6,2
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),7,6
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),8,8
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),9,8
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),10,5
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),11,5
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),12,8
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),13,8
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),14,15
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),15,14
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),16,21
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),17,54
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),18,58
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),19,34
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),20,20
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),21,14
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),22,10
+Al Khail Metro Station,Red Metro Line,Weekday (Mon-Fri),23,4
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),4,1
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),7,2
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),8,3
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),9,4
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),10,7
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),11,4
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),12,1
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),13,3
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),14,4
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),15,2
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),16,7
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),17,7
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),18,8
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),19,5
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),20,7
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),21,6
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),22,4
+Al Khail Metro Station,Red Metro Line,Weekend (Sat-Sun),23,2
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),4,2
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),5,14
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),6,47
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),7,72
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),8,77
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),9,64
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),10,44
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),11,29
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),12,28
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),13,17
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),14,33
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),15,14
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),16,30
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),17,53
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),18,47
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),19,34
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),20,29
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),21,13
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),22,30
+Al Nahda Metro Station,Green Metro Line,Weekday (Mon-Fri),23,7
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),5,5
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),6,7
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),7,12
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),8,19
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),9,20
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),10,13
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),11,12
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),12,14
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),13,9
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),14,11
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),15,12
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),16,12
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),17,13
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),18,19
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),19,9
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),20,15
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),21,20
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),22,8
+Al Nahda Metro Station,Green Metro Line,Weekend (Sat-Sun),23,4
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),0,2
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),4,2
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),5,13
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),6,36
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),7,52
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),8,54
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),9,49
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),10,42
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),11,31
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),12,20
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),13,16
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),14,18
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),15,16
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),16,24
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),17,47
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),18,47
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),19,43
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),20,32
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),21,27
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),22,20
+Al Qiyadah Metro Station,Green Metro Line,Weekday (Mon-Fri),23,16
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),4,1
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),5,4
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),6,2
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),7,8
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),8,9
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),9,12
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),10,11
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),11,13
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),12,9
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),13,16
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),14,3
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),15,16
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),16,11
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),17,10
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),18,14
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),19,15
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),20,18
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),21,13
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),22,13
+Al Qiyadah Metro Station,Green Metro Line,Weekend (Sat-Sun),23,3
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),5,7
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),6,20
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),7,29
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),8,39
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),9,17
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),10,25
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),11,23
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),12,18
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),13,19
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),14,18
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),15,27
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),16,23
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),17,40
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),18,51
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),19,53
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),20,35
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),21,17
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),22,11
+Al Qusais  Metro Station,Green Metro Line,Weekday (Mon-Fri),23,4
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),5,1
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),6,3
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),7,2
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),8,6
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),9,8
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),10,7
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),11,5
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),12,5
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),13,13
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),14,7
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),15,9
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),16,13
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),17,17
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),18,10
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),19,16
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),20,10
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),21,8
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),22,6
+Al Qusais  Metro Station,Green Metro Line,Weekend (Sat-Sun),23,3
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),5,4
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),6,8
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),7,12
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),8,15
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),9,7
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),10,15
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),11,18
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),12,25
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),13,21
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),14,18
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),15,22
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),16,17
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),17,22
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),18,68
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),19,65
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),20,37
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),21,37
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),22,11
+Al Ras Metro Station,Green Metro Line,Weekday (Mon-Fri),23,6
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),5,2
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),6,2
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),7,1
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),8,2
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),9,4
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),10,4
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),11,8
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),12,7
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),13,7
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),14,7
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),15,9
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),16,9
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),17,11
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),18,20
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),19,18
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),20,13
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),21,12
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),22,2
+Al Ras Metro Station,Green Metro Line,Weekend (Sat-Sun),23,5
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),0,1
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),4,19
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),5,105
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),6,167
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),7,200
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),8,234
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),9,168
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),10,95
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),11,95
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),12,76
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),13,89
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),14,55
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),15,55
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),16,65
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),17,96
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),18,90
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),19,95
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),20,68
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),21,75
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),22,61
+Al Rigga Metro Station,Red Metro Line,Weekday (Mon-Fri),23,17
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),4,4
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),5,11
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),6,26
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),7,41
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),8,61
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),9,37
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),10,44
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),11,60
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),12,41
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),13,36
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),14,30
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),15,42
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),16,36
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),17,56
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),18,51
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),19,45
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),20,46
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),21,28
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),22,32
+Al Rigga Metro Station,Red Metro Line,Weekend (Sat-Sun),23,10
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),4,2
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),5,30
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),6,42
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),7,78
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),8,98
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),9,96
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),10,61
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),11,41
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),12,43
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),13,66
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),14,50
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),15,43
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),16,43
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),17,56
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),18,87
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),19,102
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),20,89
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),21,92
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),22,84
+Baniyas Square Metro Station,Green Metro Line,Weekday (Mon-Fri),23,26
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),5,5
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),6,6
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),7,10
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),8,30
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),9,23
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),10,20
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),11,20
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),12,32
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),13,29
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),14,36
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),15,27
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),16,16
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),17,33
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),18,38
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),19,33
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),20,53
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),21,51
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),22,34
+Baniyas Square Metro Station,Green Metro Line,Weekend (Sat-Sun),23,15
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),0,1
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),4,16
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),5,96
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),6,150
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),7,155
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),8,210
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),9,199
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),10,113
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),11,90
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),12,104
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),13,98
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),14,80
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),15,89
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),16,102
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),17,138
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),18,166
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),19,163
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),20,129
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),21,126
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),22,97
+BurJuman Metro Station,Red Metro Line,Weekday (Mon-Fri),23,51
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),0,1
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),4,5
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),5,14
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),6,31
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),7,45
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),8,55
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),9,58
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),10,47
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),11,43
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),12,42
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),13,47
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),14,51
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),15,57
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),16,55
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),17,65
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),18,78
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),19,75
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),20,72
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),21,66
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),22,58
+BurJuman Metro Station,Red Metro Line,Weekend (Sat-Sun),23,23
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),0,3
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),4,3
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),5,12
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),6,15
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),7,39
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),8,34
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),9,37
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),10,37
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),11,37
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),12,43
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),13,48
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),14,43
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),15,62
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),16,93
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),17,139
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),18,163
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),19,130
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),20,105
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),21,87
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),22,91
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekday (Mon-Fri),23,40
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),0,1
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),4,1
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),5,3
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),6,2
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),7,8
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),8,10
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),9,12
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),10,18
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),11,17
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),12,15
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),13,17
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),14,30
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),15,22
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),16,47
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),17,38
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),18,53
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),19,51
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),20,56
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),21,58
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),22,39
+Burj Khalifa/ Dubai Mall Metro Station,Red Metro Line,Weekend (Sat-Sun),23,36
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),4,2
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),5,27
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),6,38
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),7,72
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),8,71
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),9,62
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),10,64
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),11,45
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),12,55
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),13,55
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),14,64
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),15,61
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),16,112
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),17,172
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),18,172
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),19,162
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),20,107
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),21,53
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),22,59
+Business Bay Metro Station,Red Metro Line,Weekday (Mon-Fri),23,27
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),5,9
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),6,7
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),7,10
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),8,25
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),9,24
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),10,24
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),11,20
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),12,16
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),13,27
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),14,28
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),15,26
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),16,27
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),17,37
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),18,43
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),19,39
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),20,37
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),21,31
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),22,23
+Business Bay Metro Station,Red Metro Line,Weekend (Sat-Sun),23,11
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),4,2
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),5,15
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),6,34
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),7,67
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),8,75
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),9,53
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),10,58
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),11,58
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),12,53
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),13,54
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),14,69
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),15,64
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),16,75
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),17,114
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),18,159
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),19,120
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),20,107
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),21,66
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),22,74
+City Centre Deira Metro Station,Red Metro Line,Weekday (Mon-Fri),23,11
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),0,4
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),4,2
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),5,2
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),6,6
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),7,12
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),8,18
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),9,12
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),10,17
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),11,20
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),12,36
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),13,15
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),14,27
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),15,29
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),16,49
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),17,38
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),18,46
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),19,53
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),20,45
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),21,46
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),22,49
+City Centre Deira Metro Station,Red Metro Line,Weekend (Sat-Sun),23,7
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),6,2
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),7,3
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),8,2
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),9,4
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),10,2
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),11,3
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),12,6
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),13,5
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),14,2
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),15,5
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),16,17
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),17,37
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),18,32
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),19,32
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),20,19
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),21,13
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),22,9
+Creek Metro Station,Green Metro Line,Weekday (Mon-Fri),23,4
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),8,1
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),9,1
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),10,4
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),11,1
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),12,3
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),13,4
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),14,1
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),15,2
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),16,3
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),17,10
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),18,8
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),19,6
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),20,18
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),21,12
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),22,8
+Creek Metro Station,Green Metro Line,Weekend (Sat-Sun),23,1
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),4,7
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),5,8
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),6,24
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),7,70
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),8,68
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),9,41
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),10,28
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),11,39
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),12,38
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),13,40
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),14,53
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),15,67
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),16,80
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),17,134
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),18,187
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),19,108
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),20,103
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),21,65
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),22,49
+DMCC Metro Station,Red Metro Line,Weekday (Mon-Fri),23,13
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),0,1
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),4,1
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),5,3
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),6,4
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),7,11
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),8,9
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),9,20
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),10,20
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),11,25
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),12,20
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),13,20
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),14,25
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),15,30
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),16,28
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),17,34
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),18,31
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),19,32
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),20,42
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),21,43
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),22,35
+DMCC Metro Station,Red Metro Line,Weekend (Sat-Sun),23,6
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),4,1
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),5,10
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),6,14
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),7,25
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),8,28
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),9,19
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),10,17
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),11,19
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),12,19
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),13,21
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),14,16
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),15,24
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),16,23
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),17,56
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),18,43
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),19,21
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),20,12
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),21,7
+Danube Metro Station,Red Metro Line,Weekday (Mon-Fri),22,8
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),5,3
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),6,2
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),7,7
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),8,21
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),9,6
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),10,12
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),11,20
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),12,14
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),13,19
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),14,12
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),15,19
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),16,14
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),17,13
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),18,22
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),19,15
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),20,13
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),21,5
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),22,12
+Danube Metro Station,Red Metro Line,Weekend (Sat-Sun),23,2
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),6,14
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),7,21
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),8,36
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),9,22
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),10,11
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),11,7
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),12,6
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),13,3
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),14,12
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),15,12
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),16,18
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),17,32
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),18,23
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),19,24
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),20,15
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),21,13
+Discovery Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),22,5
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),7,6
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),8,2
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),9,8
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),10,5
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),11,8
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),12,4
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),13,5
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),14,6
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),15,8
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),16,3
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),17,9
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),18,7
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),19,10
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),20,10
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),21,8
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),22,6
+Discovery Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),23,1
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),4,2
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),5,20
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),6,69
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),7,113
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),8,93
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),9,59
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),10,38
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),11,25
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),12,32
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),13,30
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),14,36
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),15,38
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),16,42
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),17,48
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),18,75
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),19,75
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),20,50
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),21,48
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),22,22
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekday (Mon-Fri),23,8
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),5,2
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),6,11
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),7,9
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),8,20
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),9,17
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),10,10
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),11,9
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),12,13
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),13,14
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),14,14
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),15,19
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),16,16
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),17,28
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),18,23
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),19,27
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),20,17
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),21,16
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),22,19
+Dubai Airport Free Zone Metro Station,Green Metro Line,Weekend (Sat-Sun),23,6
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),6,2
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),7,10
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),8,5
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),9,7
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),10,8
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),11,10
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),12,8
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),13,7
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),14,11
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),15,18
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),16,28
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),17,65
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),18,74
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),19,68
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),20,28
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),21,22
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),22,18
+Dubai Healthcare City Metro Station,Green Metro Line,Weekday (Mon-Fri),23,13
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),6,1
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),8,4
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),10,1
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),11,6
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),12,2
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),13,1
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),14,5
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),15,5
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),16,5
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),17,19
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),18,19
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),19,12
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),20,5
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),21,8
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),22,7
+Dubai Healthcare City Metro Station,Green Metro Line,Weekend (Sat-Sun),23,7
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),0,1
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),4,8
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),5,21
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),6,43
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),7,73
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),8,114
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),9,83
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),10,60
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),11,51
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),12,47
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),13,41
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),14,28
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),15,57
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),16,82
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),17,140
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),18,142
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),19,113
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),20,89
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),21,48
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),22,49
+Dubai Internet City  Metro Station,Red Metro Line,Weekday (Mon-Fri),23,10
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),4,1
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),5,1
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),6,10
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),7,18
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),8,19
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),9,31
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),10,26
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),11,23
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),12,23
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),13,27
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),14,27
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),15,28
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),16,30
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),17,37
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),18,32
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),19,24
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),20,25
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),21,25
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),22,16
+Dubai Internet City  Metro Station,Red Metro Line,Weekend (Sat-Sun),23,5
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),4,2
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),5,17
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),6,31
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),7,41
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),8,41
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),9,26
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),10,34
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),11,30
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),12,29
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),13,33
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),14,22
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),15,17
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),16,49
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),17,88
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),18,74
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),19,51
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),20,42
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),21,24
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),22,15
+Dubai Investment Park Metro Station,Red Metro Line,Weekday (Mon-Fri),23,1
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),4,1
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),5,1
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),6,9
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),7,14
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),8,25
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),9,13
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),10,13
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),11,15
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),12,23
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),13,14
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),14,19
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),15,11
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),16,26
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),17,26
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),18,23
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),19,12
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),20,20
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),21,9
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),22,5
+Dubai Investment Park Metro Station,Red Metro Line,Weekend (Sat-Sun),23,1
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),4,2
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),6,4
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),7,15
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),8,12
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),9,8
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),10,7
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),11,3
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),12,2
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),13,2
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),14,5
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),15,9
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),16,26
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),17,49
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),18,44
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),19,23
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),20,17
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),21,4
+EXPO Metro Station,Red Metro Line,Weekday (Mon-Fri),22,11
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),6,2
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),7,5
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),8,3
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),9,6
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),10,9
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),11,2
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),12,6
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),13,4
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),14,3
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),15,7
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),16,9
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),17,12
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),18,14
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),19,9
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),20,8
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),21,3
+EXPO Metro Station,Red Metro Line,Weekend (Sat-Sun),22,2
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),4,2
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),5,10
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),6,20
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),7,18
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),8,20
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),9,10
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),10,19
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),11,9
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),12,23
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),13,16
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),14,26
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),15,38
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),16,58
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),17,93
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),18,107
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),19,43
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),20,32
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),21,32
+Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),22,23
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),5,2
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),6,3
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),7,3
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),8,4
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),9,6
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),10,1
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),11,7
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),12,9
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),13,13
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),14,6
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),15,6
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),16,11
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),17,11
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),18,22
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),19,22
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),20,8
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),21,7
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),22,5
+Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),23,1
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),0,1
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),4,11
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),5,21
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),6,33
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),7,51
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),8,61
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),9,37
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),10,31
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),11,33
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),12,38
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),13,32
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),14,31
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),15,43
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),16,55
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),17,99
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),18,133
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),19,102
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),20,52
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),21,26
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),22,23
+Emirates Towers Metro Station,Red Metro Line,Weekday (Mon-Fri),23,7
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),4,1
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),5,2
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),6,7
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),7,13
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),8,18
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),9,16
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),10,12
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),11,13
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),12,24
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),13,13
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),14,27
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),15,15
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),16,20
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),17,27
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),18,30
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),19,32
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),20,16
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),21,10
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),22,15
+Emirates Towers Metro Station,Red Metro Line,Weekend (Sat-Sun),23,3
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),5,3
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),6,2
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),7,4
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),8,11
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),9,5
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),10,3
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),11,2
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),12,5
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),13,1
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),14,2
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),15,5
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),16,6
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),17,11
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),18,9
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),19,7
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),20,8
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),21,3
+Energy  Metro Station,Red Metro Line,Weekday (Mon-Fri),22,3
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),7,1
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),8,1
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),9,3
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),10,1
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),11,5
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),12,3
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),13,4
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),15,4
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),16,3
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),17,3
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),18,6
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),19,8
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),20,3
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),21,2
+Energy  Metro Station,Red Metro Line,Weekend (Sat-Sun),22,3
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),0,1
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),4,2
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),5,9
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),6,9
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),7,15
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),8,19
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),9,20
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),10,25
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),11,22
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),12,29
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),13,21
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),14,21
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),15,42
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),16,61
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),17,121
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),18,131
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),19,103
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),20,81
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),21,39
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),22,33
+Equiti Metro Station,Red Metro Line,Weekday (Mon-Fri),23,8
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),4,3
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),5,1
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),6,2
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),7,8
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),8,8
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),9,18
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),10,12
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),11,12
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),12,17
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),13,12
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),14,10
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),15,25
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),16,20
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),17,30
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),18,24
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),19,34
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),20,23
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),21,15
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),22,8
+Equiti Metro Station,Red Metro Line,Weekend (Sat-Sun),23,3
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),4,1
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),5,10
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),6,26
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),7,68
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),8,66
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),9,61
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),10,51
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),11,43
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),12,21
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),13,23
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),14,29
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),15,35
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),16,35
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),17,35
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),18,62
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),19,42
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),20,27
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),21,21
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),22,25
+Etisalat Metro Station,Green Metro Line,Weekday (Mon-Fri),23,10
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),4,1
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),5,1
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),6,5
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),7,22
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),8,14
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),9,23
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),10,16
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),11,10
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),12,8
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),13,28
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),14,9
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),15,16
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),16,17
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),17,23
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),18,26
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),19,21
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),20,21
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),21,6
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),22,17
+Etisalat Metro Station,Green Metro Line,Weekend (Sat-Sun),23,5
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),0,1
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),4,3
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),5,11
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),6,23
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),7,40
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),8,45
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),9,40
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),10,28
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),11,30
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),12,33
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),13,29
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),14,21
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),15,39
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),16,55
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),17,100
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),18,99
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),19,65
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),20,36
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),21,31
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),22,30
+Financial Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),23,9
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),5,1
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),6,2
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),7,9
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),8,13
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),9,13
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),10,9
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),11,8
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),12,16
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),13,14
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),14,19
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),15,18
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),16,16
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),17,20
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),18,17
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),19,14
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),20,21
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),21,15
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),22,18
+Financial Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),23,6
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),5,2
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),6,6
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),7,17
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),8,14
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),9,24
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),10,13
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),11,20
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),12,37
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),13,25
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),14,15
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),15,13
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),16,39
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),17,106
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),18,100
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),19,62
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),20,40
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),21,26
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),22,24
+GGICO  Metro Station,Red Metro Line,Weekday (Mon-Fri),23,1
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),5,1
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),6,1
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),7,2
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),9,3
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),10,2
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),11,8
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),12,9
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),13,7
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),14,12
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),15,14
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),16,7
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),17,22
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),18,17
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),19,13
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),20,12
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),21,8
+GGICO  Metro Station,Red Metro Line,Weekend (Sat-Sun),22,10
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),5,15
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),6,37
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),7,42
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),8,58
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),9,48
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),10,38
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),11,28
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),12,24
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),13,28
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),14,31
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),15,19
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),16,30
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),17,38
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),18,61
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),19,65
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),20,49
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),21,40
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),22,39
+Gold Souq Metro Station,Green Metro Line,Weekday (Mon-Fri),23,12
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),5,3
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),6,5
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),7,9
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),8,23
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),9,12
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),10,9
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),11,11
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),12,8
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),13,12
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),14,9
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),15,11
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),16,17
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),17,18
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),18,29
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),19,16
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),20,24
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),21,30
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),22,24
+Gold Souq Metro Station,Green Metro Line,Weekend (Sat-Sun),23,5
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),4,1
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),5,3
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),6,12
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),7,22
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),8,25
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),9,18
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),10,19
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),11,23
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),12,22
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),13,31
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),14,18
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),15,31
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),16,38
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),17,47
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),18,48
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),19,33
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),20,38
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),21,33
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),22,34
+Ibn Battuta Metro Station,Red Metro Line,Weekday (Mon-Fri),23,5
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),4,1
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),6,2
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),7,6
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),8,8
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),9,11
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),10,11
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),11,15
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),12,19
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),13,13
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),14,16
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),15,18
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),16,23
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),17,27
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),18,23
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),19,34
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),20,20
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),21,16
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),22,27
+Ibn Battuta Metro Station,Red Metro Line,Weekend (Sat-Sun),23,2
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),4,1
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),6,3
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),7,8
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),8,16
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),9,11
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),10,2
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),11,4
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),12,1
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),13,5
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),14,2
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),15,3
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),16,4
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),17,28
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),18,17
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),19,6
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),20,6
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),21,3
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),22,2
+Jabal Ali Metro Station,Red Metro Line,Weekday (Mon-Fri),23,1
+Jabal Ali Metro Station,Red Metro Line,Weekend (Sat-Sun),7,1
+Jabal Ali Metro Station,Red Metro Line,Weekend (Sat-Sun),9,1
+Jabal Ali Metro Station,Red Metro Line,Weekend (Sat-Sun),11,1
+Jabal Ali Metro Station,Red Metro Line,Weekend (Sat-Sun),13,1
+Jabal Ali Metro Station,Red Metro Line,Weekend (Sat-Sun),14,2
+Jabal Ali Metro Station,Red Metro Line,Weekend (Sat-Sun),15,1
+Jabal Ali Metro Station,Red Metro Line,Weekend (Sat-Sun),16,2
+Jabal Ali Metro Station,Red Metro Line,Weekend (Sat-Sun),17,3
+Jabal Ali Metro Station,Red Metro Line,Weekend (Sat-Sun),18,4
+Jabal Ali Metro Station,Red Metro Line,Weekend (Sat-Sun),19,1
+Jabal Ali Metro Station,Red Metro Line,Weekend (Sat-Sun),20,3
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),6,1
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),7,6
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),8,11
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),9,4
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),10,1
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),11,1
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),12,6
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),13,2
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),14,1
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),15,2
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),16,4
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),17,15
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),18,6
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),19,6
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),20,1
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),21,1
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),22,1
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekday (Mon-Fri),23,2
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekend (Sat-Sun),9,1
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekend (Sat-Sun),10,1
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekend (Sat-Sun),11,1
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekend (Sat-Sun),12,1
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekend (Sat-Sun),14,3
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekend (Sat-Sun),16,3
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekend (Sat-Sun),17,2
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekend (Sat-Sun),18,1
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekend (Sat-Sun),19,2
+Jumeirah Golf Estates Metro Station,Red Metro Line,Weekend (Sat-Sun),21,2
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),0,2
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),4,2
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),5,34
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),6,70
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),7,90
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),8,135
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),9,123
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),10,76
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),11,54
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),12,76
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),13,76
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),14,62
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),15,79
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),16,93
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),17,89
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),18,106
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),19,98
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),20,121
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),21,70
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),22,72
+Mall of the Emirates Metro Station,Red Metro Line,Weekday (Mon-Fri),23,29
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),4,2
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),5,1
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),6,9
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),7,24
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),8,39
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),9,49
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),10,36
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),11,32
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),12,28
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),13,37
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),14,37
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),15,37
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),16,59
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),17,36
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),18,65
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),19,46
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),20,60
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),21,42
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),22,48
+Mall of the Emirates Metro Station,Red Metro Line,Weekend (Sat-Sun),23,8
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),4,3
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),5,27
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),6,61
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),7,106
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),8,123
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),9,71
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),10,38
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),11,39
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),12,30
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),13,26
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),14,27
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),15,30
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),16,32
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),17,56
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),18,73
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),19,43
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),20,30
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),21,21
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),22,24
+Mashreq Metro Station,Red Metro Line,Weekday (Mon-Fri),23,8
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),5,3
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),6,10
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),7,12
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),8,28
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),9,24
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),10,16
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),11,19
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),12,9
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),13,7
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),14,6
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),15,18
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),16,24
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),17,24
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),18,23
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),19,20
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),20,19
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),21,19
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),22,13
+Mashreq Metro Station,Red Metro Line,Weekend (Sat-Sun),23,2
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),0,1
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),4,6
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),5,20
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),6,57
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),7,75
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),8,97
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),9,64
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),10,46
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),11,49
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),12,37
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),13,38
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),14,40
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),15,51
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),16,73
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),17,137
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),18,143
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),19,98
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),20,69
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),21,66
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),22,40
+ONPASSIVE Metro Station,Red Metro Line,Weekday (Mon-Fri),23,9
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),4,1
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),5,3
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),6,10
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),7,28
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),8,30
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),9,30
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),10,23
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),11,24
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),12,21
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),13,30
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),14,33
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),15,20
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),16,43
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),17,39
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),18,52
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),19,43
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),20,39
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),21,29
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),22,24
+ONPASSIVE Metro Station,Red Metro Line,Weekend (Sat-Sun),23,9
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),0,1
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),5,1
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),6,19
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),7,29
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),8,24
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),9,41
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),10,29
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),11,43
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),12,43
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),13,37
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),14,40
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),15,38
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),16,63
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),17,98
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),18,119
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),19,111
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),20,55
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),21,40
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),22,15
+Oud Metha Metro Station,Green Metro Line,Weekday (Mon-Fri),23,7
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),6,6
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),7,8
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),8,8
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),9,23
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),10,15
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),11,26
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),12,28
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),13,40
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),14,10
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),15,30
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),16,17
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),17,37
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),18,36
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),19,37
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),20,28
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),21,23
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),22,9
+Oud Metha Metro Station,Green Metro Line,Weekend (Sat-Sun),23,2
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),4,6
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),5,50
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),6,73
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),7,112
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),8,110
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),9,108
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),10,62
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),11,66
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),12,49
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),13,38
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),14,38
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),15,38
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),16,51
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),17,54
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),18,77
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),19,65
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),20,48
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),21,51
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),22,40
+Salah Al Din Metro Station,Green Metro Line,Weekday (Mon-Fri),23,13
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),5,9
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),6,15
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),7,13
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),8,36
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),9,31
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),10,22
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),11,22
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),12,20
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),13,23
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),14,28
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),15,23
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),16,26
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),17,22
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),18,27
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),19,31
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),20,26
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),21,28
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),22,23
+Salah Al Din Metro Station,Green Metro Line,Weekend (Sat-Sun),23,11
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),0,1
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),4,6
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),5,71
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),6,100
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),7,126
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),8,160
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),9,139
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),10,88
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),11,74
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),12,68
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),13,69
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),14,60
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),15,70
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),16,71
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),17,79
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),18,112
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),19,83
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),20,90
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),21,45
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),22,51
+Sharaf DG Metro Station,Green Metro Line,Weekday (Mon-Fri),23,23
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),0,1
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),4,1
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),5,11
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),6,15
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),7,33
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),8,49
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),9,40
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),10,37
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),11,34
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),12,28
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),13,29
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),14,37
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),15,31
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),16,33
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),17,39
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),18,44
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),19,47
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),20,44
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),21,27
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),22,23
+Sharaf DG Metro Station,Green Metro Line,Weekend (Sat-Sun),23,12
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),4,1
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),5,4
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),6,15
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),7,37
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),8,43
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),9,40
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),10,23
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),11,36
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),12,39
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),13,42
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),14,34
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),15,44
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),16,76
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),17,128
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),18,135
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),19,93
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),20,63
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),21,52
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),22,47
+Sobha Realty Metro Station,Red Metro Line,Weekday (Mon-Fri),23,9
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),5,2
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),6,2
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),7,6
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),8,8
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),9,9
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),10,15
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),11,15
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),12,17
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),13,9
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),14,15
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),15,14
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),16,19
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),17,28
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),18,30
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),19,26
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),20,27
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),21,21
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),22,21
+Sobha Realty Metro Station,Red Metro Line,Weekend (Sat-Sun),23,5
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),0,2
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),4,7
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),5,26
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),6,92
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),7,145
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),8,150
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),9,101
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),10,68
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),11,37
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),12,67
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),13,41
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),14,41
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),15,44
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),16,52
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),17,50
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),18,86
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),19,51
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),20,39
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),21,25
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),22,38
+Stadium Metro Station,Green Metro Line,Weekday (Mon-Fri),23,16
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),4,3
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),5,6
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),6,9
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),7,23
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),8,34
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),9,35
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),10,22
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),11,24
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),12,15
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),13,20
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),14,10
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),15,32
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),16,28
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),17,36
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),18,23
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),19,29
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),20,30
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),21,23
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),22,17
+Stadium Metro Station,Green Metro Line,Weekend (Sat-Sun),23,16
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),4,3
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),5,21
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),6,71
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),7,107
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),8,119
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),9,52
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),10,22
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),11,15
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),12,14
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),13,12
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),14,16
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),15,18
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),16,35
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),17,38
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),18,46
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),19,24
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),20,14
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),21,20
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),22,8
+The Gardens Metro Station,Red Metro Line,Weekday (Mon-Fri),23,1
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),5,3
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),6,4
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),7,7
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),8,23
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),9,16
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),10,13
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),11,11
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),12,10
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),13,6
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),14,7
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),15,16
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),16,19
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),17,13
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),18,12
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),19,19
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),20,10
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),21,14
+The Gardens Metro Station,Red Metro Line,Weekend (Sat-Sun),22,7
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),5,2
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),6,4
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),7,18
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),8,10
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),9,9
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),10,13
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),11,8
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),12,11
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),13,6
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),14,13
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),15,16
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),16,36
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),17,107
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),18,115
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),19,43
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),20,12
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),21,5
+UAE Exchange Metro Station,Red Metro Line,Weekday (Mon-Fri),22,2
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),5,2
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),6,2
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),7,1
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),8,3
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),9,4
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),10,2
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),11,5
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),12,5
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),13,17
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),14,7
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),15,9
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),16,14
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),17,19
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),18,19
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),19,3
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),20,5
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),21,6
+UAE Exchange Metro Station,Red Metro Line,Weekend (Sat-Sun),22,3
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),0,1
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),4,15
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),5,68
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),6,116
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),7,127
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),8,189
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),9,126
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),10,90
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),11,96
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),12,83
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),13,79
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),14,64
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),15,77
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),16,75
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),17,107
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),18,110
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),19,99
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),20,111
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),21,100
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),22,73
+Union  Metro Station,Red Metro Line,Weekday (Mon-Fri),23,35
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),0,2
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),4,3
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),5,10
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),6,22
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),7,35
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),8,67
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),9,37
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),10,39
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),11,30
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),12,43
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),13,42
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),14,47
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),15,37
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),16,43
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),17,65
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),18,49
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),19,61
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),20,61
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),21,56
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),22,43
+Union  Metro Station,Red Metro Line,Weekend (Sat-Sun),23,14
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),4,9
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),5,27
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),6,36
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),7,48
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),8,48
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),9,43
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),10,36
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),11,16
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),12,29
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),13,26
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),14,26
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),15,23
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),16,67
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),17,87
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),18,108
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),19,70
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),20,51
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),21,33
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),22,18
+World Trade Centre Metro Station,Red Metro Line,Weekday (Mon-Fri),23,11
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),4,1
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),5,1
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),6,5
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),7,11
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),8,11
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),9,16
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),10,8
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),11,9
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),12,10
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),13,14
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),14,10
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),15,17
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),16,21
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),17,19
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),18,23
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),19,24
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),20,8
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),21,9
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),22,9
+World Trade Centre Metro Station,Red Metro Line,Weekend (Sat-Sun),23,4
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),4,4
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),5,36
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),6,89
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),7,133
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),8,128
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),9,63
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),10,64
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),11,44
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),12,52
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),13,44
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),14,37
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),15,51
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),16,62
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),17,101
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),18,95
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),19,68
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),20,61
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),21,57
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),22,43
+centrepoint Metro Station,Red Metro Line,Weekday (Mon-Fri),23,4
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),4,1
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),5,7
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),6,17
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),7,21
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),8,37
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),9,33
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),10,17
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),11,32
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),12,28
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),13,16
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),14,30
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),15,19
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),16,30
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),17,35
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),18,36
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),19,35
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),20,24
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),21,24
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),22,25
+centrepoint Metro Station,Red Metro Line,Weekend (Sat-Sun),23,1
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),4,5
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),5,38
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),6,53
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),7,79
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),8,56
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),9,67
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),10,47
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),11,45
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),12,36
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),13,28
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),14,33
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),15,42
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),16,42
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),17,42
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),18,75
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),19,67
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),20,38
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),21,32
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),22,26
+max Metro Station,Red Metro Line,Weekday (Mon-Fri),23,6
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),5,4
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),6,8
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),7,19
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),8,27
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),9,30
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),10,21
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),11,17
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),12,13
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),13,14
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),14,16
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),15,13
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),16,20
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),17,19
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),18,20
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),19,27
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),20,12
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),21,20
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),22,16
+max Metro Station,Red Metro Line,Weekend (Sat-Sun),23,3

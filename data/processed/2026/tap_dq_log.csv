@@ -1,0 +1,7 @@
+step,rows_remaining,rows_dropped,reason
+rows_read,130182260,,All rows in the split files (212 malformed lines skipped)
+drop_old_july_copy,63080628,67101632,Old-format block (re-copy of July export) in every file
+keep_check_in,33945640,29134988,Check-outs removed
+drop_missing_or_bad,33945619,21,"Missing or cut-off station name (byte-chunk fragment), missing line, placeholder or unparseable time"
+deduplicate,31084745,2860874,Chunks repeated across files / days loaded twice
+drop_partial_days,30831514,253231,"Days with < 50% of median (564,608) or < 18 hours: 2026-08-21, 2026-08-22, 2026-09-12, 2026-09-18, 2026-10-10, 2026-10-31, 2026-11-14, 2026-11-17, 2026-11-22, 2026-11-24"

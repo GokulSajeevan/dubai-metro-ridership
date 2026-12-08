@@ -1,0 +1,410 @@
+{
+  "official": {
+    "months": "Jan-August 2026",
+    "ytd_riders": 179059814,
+    "same_months_2025": 189593575,
+    "yoy_pct": -5.6,
+    "red_pct": 66.0,
+    "green_pct": 34.0,
+    "busiest_month": [
+      "January",
+      27814802,
+      897252
+    ],
+    "quietest_month": [
+      "May",
+      20484406,
+      660787
+    ],
+    "busiest_month_by_day": [
+      "February",
+      917785
+    ],
+    "top10": [
+      [
+        1,
+        "Burjuman",
+        11198697,
+        6.25,
+        -2.4
+      ],
+      [
+        2,
+        "Al Rigga",
+        8524924,
+        4.76,
+        -5.0
+      ],
+      [
+        3,
+        "Union",
+        8455595,
+        4.72,
+        -2.9
+      ],
+      [
+        4,
+        "Mall of the Emirates",
+        6746223,
+        3.77,
+        -6.5
+      ],
+      [
+        5,
+        "Business Bay",
+        6568867,
+        3.67,
+        -6.5
+      ],
+      [
+        6,
+        "Sharaf DG",
+        6449370,
+        3.6,
+        -5.6
+      ],
+      [
+        7,
+        "ADCB",
+        6152142,
+        3.44,
+        -3.4
+      ],
+      [
+        8,
+        "Burj Khalifa/ Dubai Mall",
+        5832278,
+        3.26,
+        -15.9
+      ],
+      [
+        9,
+        "Dubai Internet City",
+        5336141,
+        2.98,
+        -10.0
+      ],
+      [
+        10,
+        "ONPASSIVE",
+        5282288,
+        2.95,
+        -2.3
+      ]
+    ],
+    "bottom10": [
+      [
+        53,
+        "Jumeirah Golf Estates",
+        247483,
+        0.14,
+        4.3
+      ],
+      [
+        52,
+        "Energy",
+        353350,
+        0.2,
+        6.9
+      ],
+      [
+        51,
+        "National Paints",
+        398473,
+        0.22,
+        -3.3
+      ],
+      [
+        50,
+        "Creek",
+        848737,
+        0.47,
+        -10.6
+      ],
+      [
+        49,
+        "Discovery Gardens",
+        1023027,
+        0.57,
+        0.5
+      ],
+      [
+        48,
+        "Al Fardan Exchange",
+        1031531,
+        0.58,
+        -13.8
+      ],
+      [
+        47,
+        "Al Furjan",
+        1102320,
+        0.62,
+        -1.7
+      ],
+      [
+        46,
+        "Al Jadaf",
+        1128770,
+        0.63,
+        0.5
+      ],
+      [
+        45,
+        "EXPO",
+        1136835,
+        0.63,
+        23.5
+      ],
+      [
+        44,
+        "Airport Terminal 3",
+        1283790,
+        0.72,
+        -2.5
+      ]
+    ],
+    "glow_up": [
+      [
+        "EXPO",
+        23.5,
+        1136835
+      ],
+      [
+        "Life Pharmacy",
+        10.0,
+        1522956
+      ],
+      [
+        "Energy",
+        6.9,
+        353350
+      ]
+    ],
+    "cooling_off": [
+      [
+        "Airport Terminal 1",
+        -26.0,
+        1723986
+      ],
+      [
+        "Burj Khalifa/ Dubai Mall",
+        -15.9,
+        5832278
+      ],
+      [
+        "Emirates Towers",
+        -15.5,
+        3438605
+      ]
+    ]
+  },
+  "tap": {
+    "days": 53,
+    "weekdays": 38,
+    "weekend_days": 15,
+    "checkins": 30831514,
+    "first_day": "2026-08-02",
+    "last_day": "2026-11-28",
+    "avg_weekday": 609428,
+    "avg_weekend_day": 511550,
+    "busiest_day": [
+      "2026-11-25",
+      691413
+    ],
+    "quietest_day": [
+      "2026-08-23",
+      393409
+    ],
+    "top_hour": [
+      18,
+      9.9
+    ],
+    "weekday_peak": [
+      18,
+      10.3
+    ],
+    "weekend_peak": [
+      18,
+      8.7
+    ],
+    "am_rush_07_10": [
+      20.9,
+      14.1
+    ],
+    "pm_rush_17_20": [
+      27.2,
+      25.0
+    ],
+    "line_split_pct": {
+      "Green Line": 32.1,
+      "Red Line": 67.9
+    },
+    "line_peaks": {
+      "Green Line | Weekday (Mon-Fri)": [
+        18,
+        9.4
+      ],
+      "Green Line | Weekend (Sat-Sun)": [
+        18,
+        9.0
+      ],
+      "Red Line | Weekday (Mon-Fri)": [
+        18,
+        10.8
+      ],
+      "Red Line | Weekend (Sat-Sun)": [
+        18,
+        8.6
+      ]
+    },
+    "busiest_weekday": [
+      "Wednesday",
+      620189,
+      9
+    ],
+    "quietest_weekday": [
+      "Sunday",
+      470738,
+      8
+    ],
+    "top_zone": [
+      "Zone 5",
+      40.1
+    ],
+    "min_station_checkins": 57397,
+    "eligible_stations": 53,
+    "early_bird": [
+      [
+        "Al Rigga",
+        11.8,
+        1339357
+      ],
+      [
+        "The Gardens",
+        10.8,
+        406726
+      ]
+    ],
+    "night_owl": [
+      [
+        "Burj Khalifa/ Dubai Mall",
+        12.9,
+        920830
+      ],
+      [
+        "Airport Terminal 1",
+        8.6,
+        355776
+      ]
+    ],
+    "weekend_warrior": [
+      [
+        "Danube",
+        1.58,
+        332734
+      ],
+      [
+        "Energy",
+        1.5,
+        72014
+      ]
+    ],
+    "nine_to_five": [
+      [
+        "Jabal Ali",
+        0.47,
+        78992
+      ],
+      [
+        "Emirates",
+        0.49,
+        380184
+      ]
+    ],
+    "one_hour_wonder": [
+      [
+        "UAE Exchange",
+        25.4,
+        17,
+        273962
+      ],
+      [
+        "EXPO",
+        21.3,
+        17,
+        179315
+      ]
+    ]
+  },
+  "dq": [
+    [
+      "rows_read",
+      130182260,
+      "",
+      "All rows in the split files (212 malformed lines skipped)"
+    ],
+    [
+      "drop_old_july_copy",
+      63080628,
+      67101632.0,
+      "Old-format block (re-copy of July export) in every file"
+    ],
+    [
+      "keep_check_in",
+      33945640,
+      29134988.0,
+      "Check-outs removed"
+    ],
+    [
+      "drop_missing_or_bad",
+      33945619,
+      21.0,
+      "Missing or cut-off station name (byte-chunk fragment), missing line, placeholder or unparseable time"
+    ],
+    [
+      "deduplicate",
+      31084745,
+      2860874.0,
+      "Chunks repeated across files / days loaded twice"
+    ],
+    [
+      "drop_partial_days",
+      30831514,
+      253231.0,
+      "Days with < 50% of median (564,608) or < 18 hours: 2026-08-21, 2026-08-22, 2026-09-12, 2026-09-18, 2026-10-10, 2026-10-31, 2026-11-14, 2026-11-17, 2026-11-22, 2026-11-24"
+    ]
+  ],
+  "validation": {
+    "aug_tap_days": [
+      "2026-08-02",
+      "2026-08-03",
+      "2026-08-04",
+      "2026-08-05",
+      "2026-08-06",
+      "2026-08-07",
+      "2026-08-08",
+      "2026-08-09",
+      "2026-08-10",
+      "2026-08-11",
+      "2026-08-12",
+      "2026-08-13",
+      "2026-08-15",
+      "2026-08-16",
+      "2026-08-17",
+      "2026-08-18",
+      "2026-08-19",
+      "2026-08-20",
+      "2026-08-23",
+      "2026-08-24",
+      "2026-08-25",
+      "2026-08-26",
+      "2026-08-27",
+      "2026-08-28",
+      "2026-08-29"
+    ],
+    "aug_tap_avg_per_day": 536383,
+    "aug_official_avg_per_day": 676302,
+    "gap_pct": -20.7
+  }
+}

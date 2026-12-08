@@ -1,0 +1,8 @@
+step,rows_remaining,rows_dropped,reason
+rows_in,6290805,,All rows in the downloaded parts
+keep_check_in,3175708,3115097,Check-outs removed: question is about entries
+drop_missing_station_or_line,3173750,1958,Station (end_location) or line_name is null
+keep_window_2026-05-01_to_07-11,62068,3111682,Outside window: earlier periods mostly lack times (00:00:00.000)
+drop_placeholder_or_bad_time,62068,0,Time is exactly 00:00:00.000 (placeholder) or unparseable
+drop_partial_days,61363,705,Days with < 50% of median daily check-ins
+side_table_h1_2026_station_totals,156151,,"Separate branch after drop_missing_station_or_line: Jan-Jun 2026 check-ins, any time"

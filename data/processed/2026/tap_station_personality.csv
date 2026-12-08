@@ -1,0 +1,54 @@
+station,total,pct_before_7,pct_from_22,weekend_vs_weekday_per_day,wd_peak_hour,pct_weekday_in_peak_hour,eligible
+BurJuman,1719325,8.4,6.8,0.89,8,8.6,True
+Al Rigga,1339357,11.8,4.3,0.87,8,10.6,True
+Union,1296893,8.3,7.0,0.98,8,8.9,True
+Sharaf DG,1127506,8.7,5.0,0.87,8,10.3,True
+Mall of the Emirates,1098582,4.8,7.1,1.01,18,8.1,True
+ADCB,1040998,9.9,5.7,0.95,8,11.9,True
+Business Bay,997670,3.8,5.6,0.68,18,13.1,True
+Burj Khalifa/ Dubai Mall,920830,1.7,12.9,0.95,18,12.9,True
+Dubai Internet City,916185,5.2,3.9,0.7,18,11.5,True
+City Centre Deira,890087,3.8,7.8,0.88,18,12.4,True
+Baniyas Square,878923,4.5,8.1,0.93,18,7.7,True
+ONPASSIVE,861326,5.1,5.3,0.97,18,12.0,True
+DMCC,810241,2.5,6.0,0.77,18,14.3,True
+Salah Al Din,789947,9.0,5.3,0.88,8,10.4,True
+Stadium,784860,8.6,4.5,0.79,8,12.4,True
+centrepoint,783141,8.6,3.8,0.79,7,10.6,True
+Al Ghubaiba,780150,6.7,6.7,1.13,8,8.9,True
+Abu Baker Al Siddique,725507,10.1,4.1,0.82,7,11.1,True
+Oud Metha,647602,1.8,4.1,1.08,18,15.2,True
+Sobha Realty,629251,1.9,6.5,0.71,18,14.5,True
+Emirates Towers,629043,5.5,4.5,0.65,18,13.7,True
+max,618888,8.6,4.6,0.93,18,8.7,True
+Mashreq,597263,8.3,3.8,0.73,8,12.3,True
+World Trade Centre,578042,6.3,4.5,0.6,18,13.3,True
+Dubai Airport Free Zone,574772,7.5,4.5,0.74,8,11.6,True
+Gold Souq,527797,5.4,7.8,0.9,19,8.5,True
+Etisalat,509751,5.5,4.3,0.91,8,10.0,True
+Financial Centre,505517,4.5,5.3,0.63,18,13.9,True
+Equiti,505371,2.3,4.8,0.71,18,15.9,True
+Abu Hail,452368,7.0,4.3,0.77,18,10.7,True
+Al Nahda,434354,7.2,4.2,0.74,8,12.2,True
+Dubai Investment Park,424750,6.0,2.4,1.02,17,13.5,True
+The Gardens,406726,10.8,2.2,0.74,8,16.6,True
+Al Qiyadah,400290,5.7,5.3,0.74,8,11.0,True
+GGICO,388014,1.7,4.4,0.57,18,20.5,True
+Ibn Battuta,386267,3.0,8.0,1.34,18,9.7,True
+Emirates,380184,3.9,3.0,0.49,18,17.1,True
+Airport Terminal 1,355776,7.7,8.6,0.81,16,8.8,True
+Danube,332734,5.2,2.4,1.58,17,11.9,True
+Al Qusais,320503,4.7,4.5,0.67,18,11.7,True
+Al Ras,297071,1.7,7.1,0.76,18,15.0,True
+UAE Exchange,273962,2.1,1.2,0.57,17,25.4,True
+Dubai Healthcare City,266841,1.4,7.3,0.64,18,20.6,True
+Airport Terminal 3,244573,10.5,6.2,0.77,17,7.9,True
+Al Jadaf,227137,2.8,6.8,0.71,18,13.0,True
+Al Furjan,226920,8.9,2.2,0.73,8,15.7,True
+Discovery Gardens,207475,4.9,3.2,0.87,8,10.7,True
+Al Khail,184090,1.6,4.6,0.52,18,20.6,True
+EXPO,179315,2.8,2.9,0.71,17,21.3,True
+Creek,148936,1.1,6.2,0.86,17,19.9,True
+Jabal Ali,78992,3.2,2.6,0.47,8,16.1,True
+Energy,72014,2.3,5.1,1.5,17,12.6,True
+Jumeirah Golf Estates,57397,1.6,1.6,0.85,17,16.8,True

@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "title": "Dubai Metro Rewind 2026",
+    "window": "1 May - 11 Jul 2026",
+    "h1": "Jan - Jun 2026",
+    "timed_checkins": 61363,
+    "days_used": 48,
+    "h1_checkins": 156151,
+    "n_stations": 53,
+    "min_n": 500,
+    "n_eligible": 44,
+    "source": "RTA metro ridership open data via Dubai Pulse (Dubai Open Data Licence). Independent analysis; not affiliated with or endorsed by RTA or Dubai Pulse."
+  },
+  "top10": [
+    {
+      "rank": 1,
+      "station": "BurJuman",
+      "pct": 5.22
+    },
+    {
+      "rank": 2,
+      "station": "Union",
+      "pct": 4.29
+    },
+    {
+      "rank": 3,
+      "station": "Al Rigga",
+      "pct": 4.22
+    },
+    {
+      "rank": 4,
+      "station": "Mall of the Emirates",
+      "pct": 3.63
+    },
+    {
+      "rank": 5,
+      "station": "Sharaf DG",
+      "pct": 3.47
+    },
+    {
+      "rank": 6,
+      "station": "ADCB",
+      "pct": 3.32
+    },
+    {
+      "rank": 7,
+      "station": "Business Bay",
+      "pct": 3.22
+    },
+    {
+      "rank": 8,
+      "station": "Burj Khalifa/ Dubai Mall",
+      "pct": 3.12
+    },
+    {
+      "rank": 9,
+      "station": "Dubai Internet City",
+      "pct": 2.97
+    },
+    {
+      "rank": 10,
+      "station": "City Centre Deira",
+      "pct": 2.92
+    }
+  ],
+  "bottom10": [
+    {
+      "rank": 53,
+      "station": "Jumeirah Golf Estates",
+      "pct": 0.18
+    },
+    {
+      "rank": 52,
+      "station": "Jabal Ali",
+      "pct": 0.23
+    },
+    {
+      "rank": 51,
+      "station": "Energy",
+      "pct": 0.27
+    },
+    {
+      "rank": 50,
+      "station": "Creek",
+      "pct": 0.53
+    },
+    {
+      "rank": 49,
+      "station": "Discovery Gardens",
+      "pct": 0.63
+    },
+    {
+      "rank": 48,
+      "station": "Al Khail",
+      "pct": 0.67
+    },
+    {
+      "rank": 47,
+      "station": "EXPO",
+      "pct": 0.71
+    },
+    {
+      "rank": 46,
+      "station": "Al Jadaf",
+      "pct": 0.74
+    },
+    {
+      "rank": 45,
+      "station": "Al Furjan",
+      "pct": 0.74
+    },
+    {
+      "rank": 44,
+      "station": "Airport Terminal 3",
+      "pct": 0.82
+    }
+  ],
+  "top_line": {
+    "line": "Red Line",
+    "pct": 68.0,
+    "other_pct": 32.0
+  },
+  "top_hour": {
+    "hour": 18,
+    "pct": 9.4
+  },
+  "early_bird": {
+    "n": 558,
+    "station": "Airport Terminal 3",
+    "pct": 14.2,
+    "label": "of check-ins before 07:00",
+    "runner_up": "Al Rigga",
+    "runner_up_pct": 12.5
+  },
+  "night_owl": {
+    "n": 1795,
+    "station": "Burj Khalifa/ Dubai Mall",
+    "pct": 11.5,
+    "label": "of check-ins from 22:00",
+    "runner_up": "Baniyas Square",
+    "runner_up_pct": 9.1
+  },
+  "weekend_warrior": {
+    "n": 614,
+    "station": "Danube",
+    "index": 1.46,
+    "label": "weekend check-ins per day vs weekday",
+    "runner_up": "Ibn Battuta",
+    "runner_up_index": 1.42
+  },
+  "nine_to_five": {
+    "n": 430,
+    "station": "UAE Exchange",
+    "pct": 26.7,
+    "hour": 18,
+    "label": "of its weekday check-ins in one hour"
+  },
+  "top_weekday": {
+    "day": "Monday",
+    "per_day": 1462.6,
+    "n_days": 9,
+    "lowest_day": "Sunday",
+    "lowest_per_day": 1164.7,
+    "pct_above_lowest": 26.0
+  },
+  "top_zone": {
+    "zone": "Zone 5",
+    "pct": 40.7
+  },
+  "rush": {
+    "wd_am": 21.7,
+    "we_am": 15.0
+  }
+}

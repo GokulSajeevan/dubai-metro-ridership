@@ -1,0 +1,29 @@
+Top 8 stations by timed check-ins in window: BurJuman 3,361; Al Rigga 2,663; Union 2,647; Mall of the Emirates 2,252; Sharaf DG 2,201; ADCB 2,020; Business Bay 1,944; City Centre Deira 1,861
+All stations weekday peak hour: 18:00 (9.8% of weekday check-ins)
+All stations weekend peak hour: 18:00 (8.3% of weekend check-ins)
+Weekday 07:00-09:59 share: 21.7% vs weekend 15.0%
+Weekday 17:00-19:59 share: 26.1% vs weekend 23.7%
+BurJuman | Weekday (Mon-Fri): peak 08:00 (8.8%), n=2,373
+BurJuman | Weekend (Sat-Sun): peak 18:00 (7.9%), n=988
+Al Rigga | Weekday (Mon-Fri): peak 08:00 (12.1%), n=1,926
+Al Rigga | Weekend (Sat-Sun): peak 08:00 (8.3%), n=737
+Union | Weekday (Mon-Fri): peak 08:00 (10.3%), n=1,841
+Union | Weekend (Sat-Sun): peak 08:00 (8.3%), n=806
+Mall of the Emirates | Weekday (Mon-Fri): peak 08:00 (8.7%), n=1,557
+Mall of the Emirates | Weekend (Sat-Sun): peak 18:00 (9.4%), n=695
+Sharaf DG | Weekday (Mon-Fri): peak 08:00 (10.1%), n=1,586
+Sharaf DG | Weekend (Sat-Sun): peak 08:00 (8.0%), n=615
+ADCB | Weekday (Mon-Fri): peak 08:00 (13.0%), n=1,366
+ADCB | Weekend (Sat-Sun): peak 21:00 (7.8%), n=654
+Business Bay | Weekday (Mon-Fri): peak 17:00 (11.6%), n=1,480
+Business Bay | Weekend (Sat-Sun): peak 18:00 (9.3%), n=464
+City Centre Deira | Weekday (Mon-Fri): peak 18:00 (12.0%), n=1,328
+City Centre Deira | Weekend (Sat-Sun): peak 19:00 (9.9%), n=533
+Green Metro Line | Weekday (Mon-Fri): peak 08:00 (8.9%), n=14,213
+Green Metro Line | Weekend (Sat-Sun): peak 18:00 (8.3%), n=5,403
+Red Metro Line | Weekday (Mon-Fri): peak 18:00 (10.4%), n=30,212
+Red Metro Line | Weekend (Sat-Sun): peak 18:00 (8.2%), n=11,535
+H1 2026 sample check-ins (all stations): 156,151
+H1 2026 rank: BurJuman #1 (8,157, 5.22%), Union #2 (6,694, 4.29%)
+BurJuman/Union ratio: sample 1.22 vs published 8.4M/6.5M = 1.29
+Window dates present: 56 of 72; excluded partial days: 8; used: 48

@@ -1,0 +1,13 @@
+# Raw Dubai Pulse CSVs are ~147 MB each (over GitHub's 100 MB limit) and must never be committed
+data/raw/
+*.duckdb
+*.duckdb.wal
+__pycache__/
+.ipynb_checkpoints/
+
+# API key - never commit
+.env
+
+# Local only: preview server config and layout mock-up
+.claude/
+output/preview/

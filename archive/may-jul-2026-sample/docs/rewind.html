@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai Metro Rewind 2026</title>
+<style>
+  :root { --bg:#0f1226; --ink:#fff; --ink2:#b9bdd6; --blue:#338ced; --orange:#f47230; --aqua:#00b894;
+          --yellow:#f2a600; --magenta:#ee7fac; --violet:#9887ef; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { height: 100%; background: #05060f; font-family: "Segoe UI", system-ui, sans-serif; color: var(--ink); }
+  .stage { height: 100%; display: grid; place-items: center; }
+  .phone { position: relative; width: min(100vw, calc(100vh * 9 / 16)); height: min(100vh, calc(100vw * 16 / 9));
+           background: var(--bg); overflow: hidden; border-radius: 18px; user-select: none; }
+  @media (max-width: 600px) { .phone { border-radius: 0; width: 100vw; height: 100vh; } }
+  .bars { position: absolute; top: 12px; left: 12px; right: 12px; display: flex; gap: 4px; z-index: 3; }
+  .bars span { flex: 1; height: 4px; border-radius: 2px; background: rgba(255,255,255,.25); overflow: hidden; }
+  .bars span i { display: block; height: 100%; width: 0; background: #fff; }
+  .bars span.done i { width: 100%; }
+  .bars span.on i { animation: fill var(--dur) linear forwards; }
+  @keyframes fill { to { width: 100%; } }
+  .card { position: absolute; inset: 0; padding: 56px 28px 16px; display: none; flex-direction: column; }
+  .card.on { display: flex; animation: pop .45s ease-out; }
+  @keyframes pop { from { opacity: 0; transform: translateY(16px) scale(.98); } }
+  .kicker { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 15px; color: var(--c); }
+  .blob { position: absolute; width: 70%; aspect-ratio: 1; border-radius: 50%; background: var(--c); opacity: .18;
+          filter: blur(40px); right: -20%; bottom: -10%; pointer-events: none; }
+  h1 { font-size: clamp(44px, 11.5vh, 96px); line-height: .9; margin-top: 18%; }
+  h2 { font-size: clamp(26px, 5vh, 40px); margin-top: 10px; }
+  .station { font-size: clamp(28px, 6vh, 48px); font-weight: 700; margin-top: 22%; }
+  .big { font-size: clamp(64px, 16vh, 130px); font-weight: 800; color: var(--c); line-height: 1; margin-top: 18px; }
+  .lab { font-size: clamp(17px, 2.8vh, 22px); margin-top: 12px; }
+  .sub { color: var(--ink2); font-size: clamp(14px, 2.2vh, 18px); margin-top: 22px; line-height: 1.4; }
+  ol { list-style: none; padding: 0; margin-top: 18px; display: grid; gap: clamp(4px, 1vh, 10px); }
+  li { display: grid; grid-template-columns: 34px 1fr auto; align-items: center; column-gap: 8px; font-size: clamp(14px, 2.2vh, 18px); }
+  li b { color: var(--c); font-size: 1.15em; }
+  li .bar { grid-column: 2; height: 6px; border-radius: 0 3px 3px 0; background: var(--c); margin-top: 4px;
+            width: 0; transition: width .8s ease-out; }
+  li .pct { grid-row: 1; grid-column: 3; color: var(--ink2); }
+  .split { display: flex; gap: 3px; height: 26px; margin-top: 28px; }
+  .split div { border-radius: 0 4px 4px 0; }
+  .foot { margin-top: auto; padding-top: 14px; display: flex; justify-content: space-between;
+          font-size: 11px; color: var(--ink2); gap: 12px; }
+  .foot b { color: var(--c); white-space: nowrap; }
+  .hint + .foot { margin-top: 0; }
+  .nav { position: absolute; inset: 0; display: flex; z-index: 2; }
+  .nav button { flex: 1; background: none; border: 0; cursor: pointer; }
+  .nav button:focus-visible { outline: 2px solid #fff; outline-offset: -6px; }
+  .hint { margin-top: auto; position: relative; color: var(--c); font-weight: 700; font-size: 20px; }
+  .method p { font-size: clamp(13px, 2vh, 16px); margin-top: 10px; line-height: 1.4; }
+  .method p.dim { color: var(--ink2); }
+  @media (prefers-reduced-motion: reduce) { .card.on { animation: none; } li .bar { transition: none; } }
+</style>
+</head>
+<body>
+<div class="stage"><div class="phone" id="phone" aria-live="polite">
+  <div class="bars" id="bars"></div>
+  <div id="cards"></div>
+  <div class="nav"><button id="prev" aria-label="Previous card"></button><button id="next" aria-label="Next card"></button></div>
+</div></div>
+<script>window.REWIND = /*DATA-START*/{
+  "meta": {
+    "title": "Dubai Metro Rewind 2026",
+    "window": "1 May - 11 Jul 2026",
+    "h1": "Jan - Jun 2026",
+    "timed_checkins": 61363,
+    "days_used": 48,
+    "h1_checkins": 156151,
+    "n_stations": 53,
+    "min_n": 500,
+    "n_eligible": 44,
+    "source": "RTA metro ridership open data via Dubai Pulse (Dubai Open Data Licence). Independent analysis; not affiliated with or endorsed by RTA or Dubai Pulse."
+  },
+  "top10": [
+    {
+      "rank": 1,
+      "station": "BurJuman",
+      "pct": 5.22
+    },
+    {
+      "rank": 2,
+      "station": "Union",
+      "pct": 4.29
+    },
+    {
+      "rank": 3,
+      "station": "Al Rigga",
+      "pct": 4.22
+    },
+    {
+      "rank": 4,
+      "station": "Mall of the Emirates",
+      "pct": 3.63
+    },
+    {
+      "rank": 5,
+      "station": "Sharaf DG",
+      "pct": 3.47
+    },
+    {
+      "rank": 6,
+      "station": "ADCB",
+      "pct": 3.32
+    },
+    {
+      "rank": 7,
+      "station": "Business Bay",
+      "pct": 3.22
+    },
+    {
+      "rank": 8,
+      "station": "Burj Khalifa/ Dubai Mall",
+      "pct": 3.12
+    },
+    {
+      "rank": 9,
+      "station": "Dubai Internet City",
+      "pct": 2.97
+    },
+    {
+      "rank": 10,
+      "station": "City Centre Deira",
+      "pct": 2.92
+    }
+  ],
+  "bottom10": [
+    {
+      "rank": 53,
+      "station": "Jumeirah Golf Estates",
+      "pct": 0.18
+    },
+    {
+      "rank": 52,
+      "station": "Jabal Ali",
+      "pct": 0.23
+    },
+    {
+      "rank": 51,
+      "station": "Energy",
+      "pct": 0.27
+    },
+    {
+      "rank": 50,
+      "station": "Creek",
+      "pct": 0.53
+    },
+    {
+      "rank": 49,
+      "station": "Discovery Gardens",
+      "pct": 0.63
+    },
+    {
+      "rank": 48,
+      "station": "Al Khail",
+      "pct": 0.67
+    },
+    {
+      "rank": 47,
+      "station": "EXPO",
+      "pct": 0.71
+    },
+    {
+      "rank": 46,
+      "station": "Al Jadaf",
+      "pct": 0.74
+    },
+    {
+      "rank": 45,
+      "station": "Al Furjan",
+      "pct": 0.74
+    },
+    {
+      "rank": 44,
+      "station": "Airport Terminal 3",
+      "pct": 0.82
+    }
+  ],
+  "top_line": {
+    "line": "Red Line",
+    "pct": 68.0,
+    "other_pct": 32.0
+  },
+  "top_hour": {
+    "hour": 18,
+    "pct": 9.4
+  },
+  "early_bird": {
+    "n": 558,
+    "station": "Airport Terminal 3",
+    "pct": 14.2,
+    "label": "of check-ins before 07:00",
+    "runner_up": "Al Rigga",
+    "runner_up_pct": 12.5
+  },
+  "night_owl": {
+    "n": 1795,
+    "station": "Burj Khalifa/ Dubai Mall",
+    "pct": 11.5,
+    "label": "of check-ins from 22:00",
+    "runner_up": "Baniyas Square",
+    "runner_up_pct": 9.1
+  },
+  "weekend_warrior": {
+    "n": 614,
+    "station": "Danube",
+    "index": 1.46,
+    "label": "weekend check-ins per day vs weekday",
+    "runner_up": "Ibn Battuta",
+    "runner_up_index": 1.42
+  },
+  "nine_to_five": {
+    "n": 430,
+    "station": "UAE Exchange",
+    "pct": 26.7,
+    "hour": 18,
+    "label": "of its weekday check-ins in one hour"
+  },
+  "top_weekday": {
+    "day": "Monday",
+    "per_day": 1462.6,
+    "n_days": 9,
+    "lowest_day": "Sunday",
+    "lowest_per_day": 1164.7,
+    "pct_above_lowest": 26.0
+  },
+  "top_zone": {
+    "zone": "Zone 5",
+    "pct": 40.7
+  },
+  "rush": {
+    "wd_am": 21.7,
+    "we_am": 15.0
+  }
+}/*DATA-END*/; // filled by scripts/04_rewind_stats.py</script>
+<script>
+const S = window.REWIND, M = S.meta, DUR = 7000;
+const FOOT = "Sample of RTA open data (Dubai Pulse). Shares &amp; ranks, not totals.";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const hh = h => String(h).padStart(2, "0") + ":00";
+const vmax = Math.max(...S.top10.map(r => r.pct));
+
+function card(c, kicker, body, n) {
+  return `<section class="card" style="--c:var(--${c})"><div class="blob"></div>
+    <div class="kicker">${kicker}</div>${body}
+    <div class="foot"><span>${FOOT}${n ? ` n = ${n.toLocaleString()} check-ins.` : ""}</span><b>#MetroRewind</b></div></section>`;
+}
+const big = (c, k, o, val, lab, sub) => card(c, k,
+  `<div class="station">${esc(o.station)}</div><div class="big" data-count="${val}">${val}</div>
+   <div class="lab">${lab}</div><div class="sub">${sub}</div>`, o.n);
+const ranked = (c, k, title, rows, note) => card(c, k,
+  `<h2>${title}</h2><ol>${rows.map(r => `<li><b>${r.rank}</b><span>${esc(r.station)}</span>
+     <span class="pct">${r.pct.toFixed(2)}%</span><span></span><div class="bar" data-w="${r.pct / vmax * 100}"></div></li>`).join("")}</ol>
+   <div class="sub">${note}</div>`);
+
+const L = S.top_line, H = S.top_hour, R = S.rush, E = S.early_bird, N = S.night_owl,
+      W = S.weekend_warrior, T = S.nine_to_five, D = S.top_weekday, Z = S.top_zone;
+const cards = [
+  card("blue", "Dubai Metro", `<h1>Rewind<br>2026</h1><div class="sub" style="font-size:clamp(17px,3vh,24px)">What 6.29M tap records say about how Dubai rides the Metro</div>
+       <div class="hint">Tap to start →</div>`),
+  ranked("orange", "Your top stations", "Top 10 busiest", S.top10, `Share of all station check-ins, ${M.h1} sample (${M.h1_checkins.toLocaleString()} check-ins).`),
+  ranked("aqua", "The deep cuts", "Top 10 quietest", S.bottom10, `Same ${M.h1} sample, on the busiest list's scale.`),
+  card("magenta", "Your top genre", `<div class="station">${L.line}</div><div class="big" data-count="${L.pct.toFixed(0)}%">${L.pct.toFixed(0)}%</div>
+       <div class="lab">of timed check-ins</div><div class="split"><div style="flex:${L.pct};background:var(--magenta)"></div>
+       <div style="flex:${L.other_pct};background:var(--aqua)"></div></div><div class="sub">Green Line: ${L.other_pct.toFixed(0)}%</div>`),
+  card("yellow", "Your #1 hour", `<div class="big" style="margin-top:22%">${hh(H.hour)}</div>
+       <div class="lab">${H.pct}% of all timed check-ins start in this one hour</div>
+       <div class="sub">But mornings are a weekday thing: 07:00–09:59 is ${R.wd_am}% of weekday check-ins vs ${R.we_am}% at weekends.</div>`),
+  big("orange", "The early bird", E, E.pct + "%", E.label, `Runner-up: ${esc(E.runner_up)} (${E.runner_up_pct}%)`),
+  big("violet", "The night owl", N, N.pct + "%", N.label, `Runner-up: ${esc(N.runner_up)} (${N.runner_up_pct}%)`),
+  big("aqua", "The weekend warrior", W, W.index.toFixed(2) + "x", W.label, `Runner-up: ${esc(W.runner_up)} (${W.runner_up_index.toFixed(2)}x)`),
+  big("magenta", "The one-hour wonder", T, T.pct + "%", `${T.label} (${hh(T.hour)})`, "The sharpest single-hour spike of any station"),
+  card("blue", "Bonus tracks", `<div class="sub" style="margin-top:16%">Busiest day</div><div class="station" style="margin-top:4px">${D.day}s</div>
+       <div class="sub" style="margin-top:6px">${D.pct_above_lowest}% more check-ins per day than ${D.lowest_day}s (only ${D.n_days} ${D.day}s in the sample, so take it lightly)</div>
+       <div class="sub" style="margin-top:36px">Busiest fare zone</div><div class="station" style="margin-top:4px">${Z.zone}</div>
+       <div class="sub" style="margin-top:6px">${Z.pct}% of timed check-ins</div>`),
+  card("orange", "How this was made", `<div class="method" style="margin-top:14%">
+       <p>Data: RTA metro ridership open data, Dubai Pulse</p><p>6 export files, 6.29M tap records, DuckDB + Python</p>
+       <p>Peak-hour cards: ${M.timed_checkins.toLocaleString()} check-ins, ${M.days_used} days, ${M.window} (only recent period with real times)</p>
+       <p>Station ranks: ${M.h1_checkins.toLocaleString()} check-ins, ${M.h1}</p>
+       <p>Personality cards: stations with ≥ ${M.min_n} check-ins</p><p>All figures are sample shares &amp; ranks, not totals</p>
+       <p class="dim">${esc(M.source)}</p><p class="dim">Gokul Sajeevan · full method on GitHub</p></div>`),
+];
+
+const box = document.getElementById("cards"), bars = document.getElementById("bars");
+box.innerHTML = cards.join("");
+bars.innerHTML = cards.map(() => "<span><i></i></span>").join("");
+bars.style.setProperty("--dur", DUR + "ms");
+const els = [...box.children], segs = [...bars.children];
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let i = 0, timer;
+
+function countUp(el) {
+  const raw = el.dataset.count; if (!raw || still) return;
+  const m = raw.match(/^([\d.]+)(.*)$/); if (!m) return;
+  const end = parseFloat(m[1]), dp = (m[1].split(".")[1] || "").length, t0 = performance.now();
+  (function step(t) { const p = Math.min(1, (t - t0) / 900), v = end * (1 - Math.pow(1 - p, 3));
+    el.textContent = v.toFixed(dp) + m[2]; if (p < 1) requestAnimationFrame(step); })(t0);
+}
+function show(n) {
+  i = Math.max(0, Math.min(els.length - 1, n));
+  els.forEach((e, k) => e.classList.toggle("on", k === i));
+  segs.forEach((s, k) => { s.className = k < i ? "done" : ""; });
+  void segs[i].offsetWidth; segs[i].className = "on";
+  els[i].querySelectorAll("[data-count]").forEach(countUp);
+  els[i].querySelectorAll(".bar").forEach(b => { b.style.width = "0"; requestAnimationFrame(() => requestAnimationFrame(() => b.style.width = b.dataset.w + "%")); });
+  clearTimeout(timer); if (i < els.length - 1) timer = setTimeout(() => show(i + 1), DUR);
+}
+document.getElementById("next").onclick = () => show(i + 1);
+document.getElementById("prev").onclick = () => show(i - 1);
+addEventListener("keydown", e => { if (e.key === "ArrowRight" || e.key === " ") show(i + 1); if (e.key === "ArrowLeft") show(i - 1); });
+show(0);
+</script>
+</body>
+</html>
