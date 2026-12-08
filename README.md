@@ -4,7 +4,9 @@
 
 A data project on Dubai Metro ridership in 2026, combining official monthly totals with tap-level open data. It answers when the Metro is busiest by station, weekday vs weekend, and Red vs Green Line, and feeds a playful "Dubai Metro Rewind 2026".
 
-> All current numbers are in [output/rewind_2026_numbers.md](output/rewind_2026_numbers.md), with the CSVs behind them in `data/processed/2026/`. Draft charts are in `output/drafts/`, the Rewind cards in `output/rewind_cards/`, and the interactive Rewind in [docs/index.html](docs/index.html). Final graphics are in progress.
+**▶ Try the interactive Rewind: https://gokulsajeevan.github.io/dubai-metro-ridership/**
+
+> All current numbers are in [output/rewind_2026_numbers.md](output/rewind_2026_numbers.md), with the CSVs behind them in `data/processed/2026/`. Draft charts are in `output/drafts/`, the Rewind cards in `output/rewind_cards/`, and the interactive Rewind's source in [docs/index.html](docs/index.html). Final graphics are in progress.
 
 ## Question
 What are the peak hours by station, weekday vs weekend, and Red vs Green Line, and how does 2026 compare with 2025?
