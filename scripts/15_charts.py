@@ -38,6 +38,10 @@ plt.rcParams.update({"font.family": "Segoe UI", "font.size": 11, "text.color": I
                      "xtick.color": INK2, "ytick.color": INK2, "axes.edgecolor": GRID, "figure.facecolor": BG,
                      "axes.facecolor": BG, "legend.labelcolor": INK})
 
+# Display spelling: the source files write "Burjuman" and "Burj Khalifa/ Dubai Mall"
+def tidy(s):
+    return s.replace("Burjuman", "BurJuman").replace("Khalifa/ Dubai", "Khalifa/Dubai")
+
 
 def frame(title, subtitle, source, size=(10.8, 6.6)):
     fig, ax = plt.subplots(figsize=size, dpi=150)
@@ -114,12 +118,12 @@ save(fig, "02_monthly_2024_2025_2026.png")
 
 # 3. Top 10 stations
 st = pd.read_csv(P / "official_station_ytd_2026.csv").head(10).iloc[::-1]
-fig, ax = frame(f"{st.station.iloc[-1]} is the busiest station of 2026",
-                f"Boarding trips, {O['months']}, both lines combined (millions).", SRC_OFF)
+fig, ax = frame(f"{tidy(st.station.iloc[-1])} is the busiest station of 2026",
+                "Boarding trips, Jan–Aug 2026, both lines combined (millions).", SRC_OFF)
 ax.grid(axis="y", visible=False)
 ax.grid(axis="x", color=GRID, linewidth=0.8)
 fig.subplots_adjust(left=0.25)
-bars = ax.barh(st.station, st.ytd_2026 / 1e6, color=BLUE, height=0.62)
+bars = ax.barh(st.station.map(tidy), st.ytd_2026 / 1e6, color=BLUE, height=0.62)
 ax.bar_label(bars, labels=[f"{v / 1e6:.1f}M" for v in st.ytd_2026], padding=5, fontsize=10, color=INK)
 ax.tick_params(axis="y", colors=INK, labelsize=11)
 ax.xaxis.set_major_formatter(lambda v, _: f"{v:.0f}M")
@@ -171,13 +175,13 @@ fig, ax = frame("How far each station award winner is from the network",
 ax.grid(axis="y", visible=False)
 ax.grid(axis="x", color=GRID, linewidth=0.8)
 fig.subplots_adjust(left=0.30, right=0.92)
-labels = [f"{a}\n{b}{'*' if b in NOW else ''}" for a, b, _, _ in rows]
+labels = [f"{a}\n{tidy(b)}{'*' if b in NOW else ''}" for a, b, _, _ in rows]
 vals = [r[2] for r in rows]
 bars = ax.barh(labels, vals, color=[BLUE if v >= 1 else ORANGE for v in vals], height=0.6)
 ax.axvline(1, color=INK, linewidth=1.2)
 ax.text(1, len(rows) - 0.35, " network = 1×", fontsize=9, color=INK, va="bottom")
 for b, (_, _, v, txt) in zip(bars, rows):
-    ax.text(b.get_width() + 0.04, b.get_y() + b.get_height() / 2, f"{v:.1f}×   {txt}", va="center", fontsize=9.5, color=INK)
+    ax.text(max(b.get_width(), 1) + 0.04, b.get_y() + b.get_height() / 2, f"{v:.1f}×   {txt}", va="center", fontsize=9.5, color=INK)
 ax.set_xlim(0, max(vals) + 1.6)
 ax.tick_params(axis="y", colors=INK, labelsize=10.5)
 ax.xaxis.set_major_formatter(lambda v, _: f"{v:.1f}×")
@@ -189,11 +193,11 @@ save(fig, "05_station_awards_vs_network.png")
 st = pd.read_csv(P / "official_station_ytd_2026.csv")
 mv = pd.concat([st.nsmallest(3, "yoy_pct"), st.nlargest(3, "yoy_pct")]).sort_values("yoy_pct")
 fig, ax = frame("Biggest movers vs 2025",
-                f"Change in boarding trips, {O['months']} vs the same months of 2025. Three biggest rises and falls.", SRC_OFF)
+                "Change in boarding trips, Jan–Aug 2026 vs the same months of 2025. Three biggest rises and falls.", SRC_OFF)
 ax.grid(axis="y", visible=False)
 ax.grid(axis="x", color=GRID, linewidth=0.8)
 fig.subplots_adjust(left=0.25)
-bars = ax.barh(mv.station, mv.yoy_pct, color=[ORANGE if v < 0 else BLUE for v in mv.yoy_pct], height=0.6)
+bars = ax.barh(mv.station.map(tidy), mv.yoy_pct, color=[ORANGE if v < 0 else BLUE for v in mv.yoy_pct], height=0.6)
 ax.bar_label(bars, labels=[f"{v:+.1f}%" for v in mv.yoy_pct], padding=5, fontsize=10, color=INK)
 ax.axvline(0, color=INK2, linewidth=0.8)
 ax.set_xlim(mv.yoy_pct.min() - 7, mv.yoy_pct.max() + 7)

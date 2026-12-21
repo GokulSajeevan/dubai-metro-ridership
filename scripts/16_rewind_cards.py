@@ -34,6 +34,10 @@ pers = pd.read_csv(P / "tap_station_personality.csv")
 pers = pers[pers.eligible == True]  # noqa: E712
 hs = pd.read_csv(P / "tap_hourly_station.csv")
 
+# Display spelling: the source files write "Burjuman" and "Burj Khalifa/ Dubai Mall"
+def tidy(s):
+    return s.replace("Burjuman", "BurJuman").replace("Khalifa/ Dubai", "Khalifa/Dubai")
+
 
 def hourly(df):
     h = df.groupby("hour").checkins.sum().reindex(range(24), fill_value=0)
@@ -175,7 +179,7 @@ from PIL import Image  # noqa: E402
 with tempfile.TemporaryDirectory() as tmp:
     for name, html in cards.items():
         f = Path(tmp) / f"{name}.html"
-        f.write_text(html, encoding="utf-8")
+        f.write_text(tidy(html), encoding="utf-8")
         subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
                         "--window-size=1080,1350", "--virtual-time-budget=8000", f"--screenshot={OUT / (name + '.png')}",
                         f.as_uri()], capture_output=True, check=True)

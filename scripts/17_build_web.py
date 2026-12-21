@@ -67,7 +67,7 @@ DATA = {
     "repo": REPO_URL,
 }
 tpl = (ROOT / "scripts" / "templates" / "rewind.html").read_text(encoding="utf-8")
-html = tpl.replace("/*DATA*/null", json.dumps(DATA, ensure_ascii=False))
+html = tpl.replace("/*DATA*/null", json.dumps(DATA, ensure_ascii=False).replace("Burjuman", "BurJuman").replace("Khalifa/ Dubai", "Khalifa/Dubai"))
 out = ROOT / "docs" / "index.html"
 out.write_text(html, encoding="utf-8")
 print("wrote", out.relative_to(ROOT), f"({len(stations)} stations)")
