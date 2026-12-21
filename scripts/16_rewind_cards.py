@@ -1,167 +1,196 @@
-"""Bold 'Rewind' carousel cards (1080x1350, LinkedIn portrait) -> output/rewind_cards/*.png.
+"""Rewind carousel cards (1080x1350, LinkedIn portrait) -> output/rewind_cards/*.png + carousel PDF.
 
-Every number is read from output/rewind_2026_numbers.json (built by 12_rewind_numbers.py).
+Every number is read from output/rewind_2026_numbers.json (12_rewind_numbers.py) and data/processed/2026/*.csv.
+Cards are laid out as HTML and rendered with a headless Chromium browser (Microsoft Edge or Google Chrome);
+fonts (Big Shoulders Display, Space Grotesk) load from Google Fonts, so an internet connection is needed.
 Run from the repo root:  python scripts/16_rewind_cards.py
 """
-import json
-import sys
+import json, subprocess, sys
 from pathlib import Path
-
-import matplotlib
-
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
-from matplotlib import font_manager as fm  # noqa: E402
-from matplotlib.patches import Circle, FancyBboxPatch  # noqa: E402
+import pandas as pd
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "output" / "rewind_cards"
 OUT.mkdir(parents=True, exist_ok=True)
+P = ROOT / "data" / "processed" / "2026"
 N = json.loads((ROOT / "output" / "rewind_2026_numbers.json").read_text(encoding="utf-8"))
 O, T = N["official"], N["tap"]
-
-FONTS = Path("C:/Windows/Fonts")
-BLACK = fm.FontProperties(fname=FONTS / "seguibl.ttf")   # Segoe UI Black
-BOLD = fm.FontProperties(fname=FONTS / "segoeuib.ttf")
-REG = fm.FontProperties(fname=FONTS / "segoeui.ttf")
-W, H, DPI = 1080, 1350, 150
-# Tap data still uses older station names; paired by line and volume in scripts/14_august_check.py (not an official list)
-NOW = {"Al Khail": "Al Fardan Exchange", "Etisalat": "Etisalat by e&", "GGICO": "Al Garhoud",
-       "Jabal Ali": "National Paints", "Mashreq": "Insurance Market", "UAE Exchange": "Life Pharmacy"}
+BROWSERS = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+            r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
+            r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+            "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "/usr/bin/google-chrome", "/usr/bin/chromium"]
+EDGE = next((b for b in BROWSERS if Path(b).exists()), None)
+if EDGE is None:
+    sys.exit("Needs Microsoft Edge or Google Chrome to render the cards (see BROWSERS at the top of this script).")
+TOTAL = 7
+REPO_URL = "github.com/GokulSajeevan/dubai-metro-ridership"
 TAP_SRC = f"Open RTA tap data via data.dubai · {T['days']} days, Aug–Nov 2026 · stations with ≥ 20,000 check-ins"
 OFF_SRC = "DDSE monthly Metro ridership (data source RTA) via data.dubai"
-DISCLAIMER = "Independent analysis. Not affiliated with or endorsed by RTA, DDSE, Digital Dubai or the Dubai Government."
+DIS = "Independent analysis. Not affiliated with or endorsed by RTA, DDSE, Digital Dubai or the Dubai Government."
+NOW = {"Al Khail": "Al Fardan Exchange", "GGICO": "Al Garhoud", "Jabal Ali": "National Paints", "UAE Exchange": "Life Pharmacy"}
+
+pers = pd.read_csv(P / "tap_station_personality.csv")
+pers = pers[pers.eligible == True]  # noqa: E712
+hs = pd.read_csv(P / "tap_hourly_station.csv")
 
 
-def card(bg, fg, accent, line_y, motif="line"):
-    fig = plt.figure(figsize=(W / DPI, H / DPI), dpi=DPI)
-    ax = fig.add_axes([0, 0, 1, 1])
-    ax.set_xlim(0, W), ax.set_ylim(0, H), ax.axis("off")
-    ax.add_patch(plt.Rectangle((0, 0), W, H, color=bg, zorder=0))
-    # big off-canvas circle
-    ax.add_patch(Circle((W * 0.97, H * 0.93), 270, color=accent, alpha=0.9, zorder=1))
-    if motif == "stars":
-        for x, y, r in ((700, 470, 5), (860, 420, 3), (980, 500, 4), (780, 560, 3), (930, 600, 5), (640, 400, 3)):
-            ax.add_patch(Circle((x, y), r, color=fg, alpha=0.8, zorder=1))
-    # metro line motif: thick track with station dots, last one bigger
-    ax.plot([-20, W + 20], [line_y, line_y + 140], color=accent, linewidth=22, solid_capstyle="butt", zorder=2)
-    for i, x in enumerate((120, 330, 540, 750, 960)):
-        y = line_y + 140 * (x + 20) / (W + 40)
-        big = i == 3
-        ax.add_patch(Circle((x, y), 30 if big else 17, facecolor=bg, edgecolor=fg, linewidth=6 if big else 4, zorder=3))
-    return fig, ax
+def hourly(df):
+    h = df.groupby("hour").checkins.sum().reindex(range(24), fill_value=0)
+    return h / h.sum() * 100
 
 
-def fit(ax, x, y, s, fp, size, max_w, **kw):
-    """Draw text, shrinking the font until it fits max_w pixels."""
-    while True:
-        t = ax.text(x, y, s, fontproperties=fp, fontsize=size, **kw)
-        bb = t.get_window_extent(renderer=ax.figure.canvas.get_renderer())
-        if bb.width <= max_w * DPI / 100 * 100 / DPI or size <= 12:
-            return t
-        t.remove()
-        size -= 2
+NET = hourly(hs)
+NET_WD = hourly(hs[hs.day_type.str.startswith("Weekday")])
+NET_RATIO = round(T["avg_weekend_day"] / T["avg_weekday"], 2)
 
 
-def header(ax, fg, n, total):
-    ax.text(70, H - 80, "DUBAI METRO REWIND · 2026 SO FAR", fontproperties=BOLD, fontsize=13, color=fg, va="top")
-    ax.text(W - 70, H - 80, f"{n:02d} / {total:02d}", fontproperties=BOLD, fontsize=13, color=fg, va="top", ha="right")
+def nm(s):
+    return f"{s}*" if s in NOW else s
 
 
-def footer(ax, fg, src):
-    ax.text(70, 95, src, fontproperties=REG, fontsize=7.5, color=fg, alpha=0.85)
-    ax.text(70, 60, DISCLAIMER, fontproperties=REG, fontsize=7.5, color=fg, alpha=0.85)
+def top5(col, asc=False, fmt="{:.1f}%"):
+    d = pers.sort_values(col, ascending=asc).head(5).iloc[::-1]
+    return [(nm(r.station), fmt.format(r[col])) for _, r in d.iterrows()]
 
 
-def pill(ax, x, y, text, fg, bg, size=26, max_w=940):
-    t = fit(ax, x + 34, y, text, BLACK, size, max_w - 68, color=bg, va="center", zorder=6)
-    bb = t.get_window_extent(renderer=ax.figure.canvas.get_renderer())
-    w, h = bb.width * W / (W / DPI * DPI), bb.height * H / (H / DPI * DPI)
-    ax.add_patch(FancyBboxPatch((x, y - h / 2 - 22), w + 68, h + 44, boxstyle="round,pad=0,rounding_size=40",
-                                facecolor=fg, edgecolor="none", zorder=5))
+def station(s, wd=False):
+    x = hs[hs.station == s]
+    return hourly(x[x.day_type.str.startswith("Weekday")] if wd else x)
 
 
-AWARDS = [  # title, key, hero format, caption, runner-up format, colours (bg, fg, accent), motif
-    ("The Early Bird", "early_bird", "{:.1f}%", "of its check-ins happen\nbefore 7 in the morning", "{:.1f}%",
-     ("#ffcf3f", "#14161a", "#f47230"), "line"),
-    ("The Night Owl", "night_owl", "{:.1f}%", "of its check-ins happen\nafter 10 at night", "{:.1f}%",
-     ("#1b1442", "#ffffff", "#6c5ce7"), "stars"),
-    ("The Weekend Warrior", "weekend_warrior", "{:.2f}×", "as busy on a weekend day\nas on a weekday", "{:.2f}×",
-     ("#f47230", "#14161a", "#ffd166"), "line"),
-    ("The 9-to-5", "nine_to_five", "{:.2f}×", "as busy on a weekend day\nas on a weekday",
-     "{:.2f}×", ("#006b12", "#ffffff", "#2fbf4a"), "line"),
-    ("The One-Hour Wonder", "one_hour_wonder", "{:.1f}%", "of weekday check-ins land\nin a single hour: {h:02d}:00", "{:.1f}%",
-     ("#c81e2b", "#ffffff", "#ff7a7a"), "line"),
-]
-TOTAL = len(AWARDS) + 2  # headline + awards + closing card
-REPO_URL = "github.com/GokulSajeevan/dubai-metro-ridership"
+HEAD = """<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Space+Grotesk:wght@300;400;500;700&display=block" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:#0d0f14;color:#f0e9dc;font-family:'Space Grotesk',sans-serif;position:relative}.a{position:absolute}
+.t{font-family:'Big Shoulders Display';font-weight:900;text-transform:uppercase;line-height:.8;letter-spacing:-.01em}
+.s{font-size:15px;letter-spacing:.1em;text-transform:uppercase;line-height:1.4}.grey{color:#f0e9dc88}.blue{color:#3d7bff}</style></head><body>"""
 
 
-def save(fig, name):
-    fig.savefig(OUT / name, dpi=DPI)
-    plt.close(fig)
-    print("wrote", name)
+def card(page, kicker, title, hero, caption, stops, line_note, facts, quip, src, note="", big_i=None, hero_size=300):
+    n = len(stops)
+    big_i = n - 1 if big_i is None else big_i
+    xs = [100 + i * (880 / (n - 1)) for i in range(n)]
+    dots = "".join(
+        f'<circle cx="{x:.0f}" cy="40" r="{22 if i == big_i else 13}" fill="#0d0f14" stroke="#f0e9dc" stroke-width="{9 if i == big_i else 6}"/>'
+        f'<text x="{x:.0f}" y="{102 if i == big_i else 92}" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="{34 if i == big_i else 26}" fill="#f0e9dc">{v}</text>'
+        f'<text x="{x:.0f}" y="{124 if i == big_i else 114}" text-anchor="middle" font-size="11.5" letter-spacing="1.2" fill="#f0e9dc99">{lab.upper()}</text>'
+        for i, ((lab, v), x) in enumerate(zip(stops, xs)))
+    fx = "".join(
+        f'<div style="flex:1;padding:0 24px;border-left:2px solid #1450b4"><div class="t" style="font-size:62px">{a}</div>'
+        f'<div class="s grey" style="margin-top:10px;font-size:12.5px">{b}</div></div>' for a, b in facts)
+    nt = f'{note}<br>' if note else ""
+    return HEAD + f"""
+<div class="a s" style="top:60px;left:80px;font-weight:700">Dubai Metro Rewind · 2026 so far</div>
+<div class="a s" style="top:60px;right:80px">Page <span class="blue" style="font-weight:700">{page:02d}</span> <span class="grey">/ {TOTAL:02d}</span></div>
+<div class="a" style="top:100px;left:80px;right:80px;border-top:2px solid #f0e9dc"></div>
+<div class="a s blue" style="top:160px;left:80px;font-weight:700">{kicker}</div>
+<div class="a t" style="top:200px;left:76px;font-size:96px">{title}</div>
+<div class="a t" style="top:310px;left:66px;font-size:{int(hero_size*1.2)}px">{hero}</div>
+<div class="a" style="top:650px;left:80px;width:800px;font-size:30px;font-weight:300;line-height:1.3">{caption}</div>
+<svg class="a" style="top:770px;left:0" width="1080" height="140" font-family="Space Grotesk">
+ <line x1="0" y1="40" x2="1080" y2="40" stroke="#1450b4" stroke-width="22"/>{dots}</svg>
+<div class="a s grey" style="top:915px;left:80px;font-size:11.5px">{line_note}</div>
+<div class="a" style="top:975px;left:56px;right:80px;display:flex">{fx}</div>
+<div class="a" style="top:1140px;left:80px;font-size:22px;color:#f0e9dcbb">{quip}</div>
+<div class="a grey" style="bottom:40px;left:80px;right:80px;font-size:12.5px;line-height:1.6">{nt}<b style="color:#f0e9dc">{REPO_URL}</b><br>{src}<br>{DIS}</div>
+</body></html>"""
 
 
-# 01 Headline
-bg, fg, ac = "#0b1f3a", "#ffffff", "#257de0"
-fig, ax = card(bg, fg, ac, 250)
-header(ax, fg, 1, TOTAL)
-ax.text(70, 1110, "So far in 2026,\nthe Metro carried", fontproperties=BOLD, fontsize=30, color=fg, va="top", linespacing=1.15)
-fit(ax, 62, 790, f"{O['ytd_riders'] / 1e6:.0f}M", BLACK, 150, 940, color="#ffcf3f", va="center")
-ax.text(70, 610, f"boarding trips, {O['months']}", fontproperties=BOLD, fontsize=20, color=fg)
-ax.text(70, 545, f"Exactly {O['ytd_riders']:,}. That's {O['yoy_pct']:+}% vs the same months of 2025.",
-        fontproperties=REG, fontsize=13, color=fg)
-ax.text(70, 495, f"Red Line {O['red_pct']}%  ·  Green Line {O['green_pct']}%", fontproperties=REG, fontsize=13, color=fg)
-footer(ax, fg, OFF_SRC)
-save(fig, "01_headline.png")
+cards = {}
+m = pd.read_csv(P / "official_monthly_2026.csv")
+cards["01_headline"] = card(
+    1, "The headline · so far in 2026", "The Metro carried", f"{O['ytd_riders']/1e6:.0f}M",
+    f"boarding trips, Jan–Aug 2026. Exactly {O['ytd_riders']:,}.",
+    [(r.month_name[:3], f"{r.total/1e6:.1f}M") for _, r in m.iterrows()], "Boarding trips per month · January was the busiest",
+    [(f"{O['red_pct']}%", "on the Red Line"), (f"{O['yoy_pct']}%", "vs Jan–Aug 2025"), ("5", "station awards, next")],
+    "Swipe for the stations with a personality.", OFF_SRC, big_i=int(m.total.idxmax()), hero_size=320)
 
-# 02-06 Awards
-for i, (title, key, hero_f, cap, run_f, (bg, fg, ac), motif) in enumerate(AWARDS, start=2):
-    win, run = T[key]
-    fig, ax = card(bg, fg, ac, 230, motif)
-    header(ax, fg, i, TOTAL)
-    ax.text(70, 1130, title.upper(), fontproperties=BLACK, fontsize=34, color=fg, va="top")
-    fit(ax, 60, 860, hero_f.format(win[1]), BLACK, 140, 940, color=fg, va="center")
-    ax.text(70, 700, cap.format(h=win[2]) if key == "one_hour_wonder" else cap, fontproperties=BOLD, fontsize=19,
-            color=fg, va="center", linespacing=1.25)
-    pill(ax, 70, 545, win[0], fg, bg)
-    y_run = 465
-    if win[0] in NOW:
-        ax.text(70, y_run, f"now {NOW[win[0]]}*", fontproperties=BOLD, fontsize=14, color=fg)
-        y_run -= 45
-    ax.text(70, y_run, f"Runner-up: {run[0]} ({run_f.format(run[1])})", fontproperties=REG, fontsize=14, color=fg)
-    note = "* The tap data uses the station's older name; current name matched by line and volume.   " \
-        if win[0] in NOW else ""
-    if note:
-        ax.text(70, 130, note.strip(), fontproperties=REG, fontsize=7.5, color=fg, alpha=0.85)
-    footer(ax, fg, TAP_SRC)
-    save(fig, f"{i:02d}_{key}.png")
+w = T["early_bird"][0]; S = station(w[0])
+cards["02_early_bird"] = card(
+    2, "Award 01", "The Early Bird", f"{w[1]}%",
+    f"of {w[0]}’s check-ins happen before 7 am. The highest share of any station.",
+    top5("pct_before_7"), "Top 5 stations by share of check-ins before 07:00",
+    [(f"{S[:7].sum()/NET[:7].sum():.1f}×", f"the network share ({NET[:7].sum():.1f}%)"),
+     (f"{int(S.idxmax()):02d}:00", f"busiest hour (network: {int(NET.idxmax()):02d}:00)"),
+     (f"{T['early_bird'][1][1]}%", f"runner-up, {T['early_bird'][1][0]}")],
+    "Up before the coffee’s even brewed.", TAP_SRC)
 
-# Closing card: how it was made
-rows_read, kept = N["dq"][0][1], N["dq"][-1][1]
-bg, fg, ac = "#14161a", "#ffffff", "#ffcf3f"
-fig, ax = card(bg, fg, "#2b2f36", 200)
-header(ax, fg, TOTAL, TOTAL)
-ax.text(70, 1130, "HOW THIS WAS MADE", fontproperties=BLACK, fontsize=34, color=fg, va="top")
-fit(ax, 62, 900, f"{rows_read / 1e6:.0f}M", BLACK, 120, 940, color=ac, va="center")
-ax.text(70, 770, f"raw tap rows cleaned down to {kept:,} check-ins", fontproperties=BOLD, fontsize=16, color=fg)
-steps = ["Split glued CSV exports, removed repeated chunks and partial days",
-         "DuckDB + SQL for cleaning, Python (pandas, matplotlib) for analysis",
-         "Totals checked against official DDSE tables and RTA's published H1 2026 figure"]
-for k, s in enumerate(steps):
-    ax.text(70, 690 - k * 52, "→  " + s, fontproperties=REG, fontsize=12.5, color=fg)
-ax.text(70, 490, "Open to entry-level data / BI analyst roles in Dubai.", fontproperties=BOLD, fontsize=16, color=ac)
-ax.text(70, 440, "Code, data notes and every number:", fontproperties=REG, fontsize=12, color=fg)
-ax.text(70, 395, REPO_URL, fontproperties=BOLD, fontsize=13, color=fg)
-footer(ax, fg, "Data: RTA Dubai Metro Ridership and DDSE monthly ridership, via data.dubai (Dubai Open Data Licence)")
-save(fig, f"{TOTAL:02d}_how_it_was_made.png")
+w = T["night_owl"][0]; S = station(w[0])
+cards["03_night_owl"] = card(
+    3, "Award 02", "The Night Owl", f"{w[1]}%",
+    f"of check-ins at {w[0]} happen from 10 pm. The highest share of any station.",
+    top5("pct_from_22"), "Top 5 stations by share of check-ins from 22:00",
+    [(f"{S[22:].sum()/NET[22:].sum():.1f}×", f"the network share ({NET[22:].sum():.1f}%)"),
+     (f"{int(S.idxmax()):02d}:00", "its busiest hour"),
+     (f"{T['night_owl'][1][1]}%", f"runner-up, {T['night_owl'][1][0]}")],
+    "Last train? Never heard of it.", TAP_SRC)
 
-# LinkedIn carousels are uploaded as a PDF document: one page per card, in order
+w = T["weekend_warrior"][0]
+cards["04_weekend_warrior"] = card(
+    4, "Award 03", "The Weekend Warrior", f"{w[1]:.2f}×",
+    f"as many check-ins per day at {w[0]} on a weekend day as on a weekday.",
+    top5("weekend_vs_weekday_per_day", fmt="{:.2f}×"), "Top 5 stations by weekend ÷ weekday check-ins per day",
+    [(f"{NET_RATIO:.2f}×", "the whole network"), (f"{T['avg_weekend_day']:,}", "network check-ins per weekend day"),
+     (f"{T['weekend_warrior'][1][1]:.2f}×", f"runner-up, {T['weekend_warrior'][1][0]}")],
+    "Lives for Saturday.", TAP_SRC)
+
+w = T["nine_to_five"][0]
+cards["05_nine_to_five"] = card(
+    5, "Award 04", "The 9-to-5", f"{w[1]:.2f}×",
+    f"as many check-ins per day at {nm(w[0])} on a weekend day as on a weekday. The quietest weekends.",
+    top5("weekend_vs_weekday_per_day", asc=True, fmt="{:.2f}×"), "5 lowest weekend ÷ weekday ratios",
+    [(f"{NET_RATIO:.2f}×", "the whole network"), (f"{T['avg_weekday']:,}", "network check-ins per weekday"),
+     (f"{T['nine_to_five'][1][1]:.2f}×", f"runner-up, {T['nine_to_five'][1][0]}")],
+    "Weekends? Not here.", TAP_SRC,
+    note="* Older names in the tap data: Jabal Ali is now National Paints, Al Khail is now Al Fardan Exchange, "
+         "UAE Exchange is now Life Pharmacy, GGICO is now Al Garhoud (matched by line and volume)")
+
+w = T["one_hour_wonder"][0]
+cards["06_one_hour_wonder"] = card(
+    6, "Award 05", "The One-Hour Wonder", f"{w[1]}%",
+    f"of weekday check-ins at {nm(w[0])} land in a single hour: {w[2]}:00.",
+    top5("pct_weekday_in_peak_hour"), "Top 5 stations by share of weekday check-ins in their busiest hour",
+    [(f"{w[1]/NET_WD.max():.1f}×", f"the network’s top weekday hour ({NET_WD.max():.1f}% at {int(NET_WD.idxmax())}:00)"),
+     ("1 in 4", f"weekday check-ins there happen at {w[2]}:00"),
+     (f"{T['one_hour_wonder'][1][1]}%", f"runner-up, {T['one_hour_wonder'][1][0]}")],
+    "Everyone, all at once.", TAP_SRC,
+    note="* Older names in the tap data: UAE Exchange is now Life Pharmacy, Al Khail is now Al Fardan Exchange, "
+         "GGICO is now Al Garhoud (matched by line and volume)")
+
+dq = {r[0]: r[1] for r in N["dq"]}
+cards["07_how_it_was_made"] = card(
+    7, "How this was made", "Clean check-ins", f"{T['checkins']/1e6:.1f}M",
+    f"from {dq['rows_read']/1e6:.1f}M raw tap rows. Cleaned with DuckDB + SQL, analysed in Python, checked against official totals.",
+    [("Read", f"{dq['rows_read']/1e6:.1f}M"), ("July re-copy out", f"{dq['drop_old_july_copy']/1e6:.1f}M"),
+     ("Check-ins only", f"{dq['keep_check_in']/1e6:.1f}M"), ("Duplicates out", f"{dq['deduplicate']/1e6:.1f}M"),
+     ("Full days only", f"{dq['drop_partial_days']/1e6:.1f}M")], "Rows left after each cleaning step",
+    [(f"{T['checkins']:,}", "check-ins kept"), (f"{T['days']}", "full days, Aug–Nov 2026")],
+    "Code, data notes and every number on GitHub.",
+    "Data: RTA Dubai Metro Ridership and DDSE monthly ridership, via data.dubai (Dubai Open Data Licence)")
+
+import tempfile  # noqa: E402
 from PIL import Image  # noqa: E402
 
-pages = [Image.open(p).convert("RGB") for p in sorted(OUT.glob("[0-9][0-9]_*.png"))]
+with tempfile.TemporaryDirectory() as tmp:
+    for name, html in cards.items():
+        f = Path(tmp) / f"{name}.html"
+        f.write_text(html, encoding="utf-8")
+        subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
+                        "--window-size=1080,1350", "--virtual-time-budget=8000", f"--screenshot={OUT / (name + '.png')}",
+                        f.as_uri()], capture_output=True, check=True)
+        print("wrote", name + ".png")
+
+# LinkedIn carousels are uploaded as a PDF document: one page per card, in order
+pages = [Image.open(OUT / f"{n}.png").convert("RGB") for n in cards]
 pdf = OUT / "dubai_metro_rewind_2026_so_far.pdf"
-pages[0].save(pdf, save_all=True, append_images=pages[1:], resolution=DPI)
+pages[0].save(pdf, save_all=True, append_images=pages[1:], resolution=150)
 print("wrote", pdf.name, f"({len(pages)} pages)")
+
+# One-row strip of all cards, used at the top of the README
+w, h, gap = 432, 540, 16
+strip = Image.new("RGB", (len(pages) * (w + gap) + gap, h + 2 * gap), "#0d0f14")
+for j, im in enumerate(pages):
+    strip.paste(im.resize((w, h)), (gap + j * (w + gap), gap))
+strip.save(OUT / "overview.png")
+print("wrote overview.png")

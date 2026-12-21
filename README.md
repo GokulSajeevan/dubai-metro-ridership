@@ -6,7 +6,9 @@ A data project on Dubai Metro ridership in 2026, combining official monthly tota
 
 **▶ Try the interactive Rewind: https://gokulsajeevan.github.io/dubai-metro-ridership/**
 
-> All current numbers are in [output/rewind_2026_numbers.md](output/rewind_2026_numbers.md), with the CSVs behind them in `data/processed/2026/`. Draft charts are in `output/drafts/`, the Rewind cards in `output/rewind_cards/`, and the interactive Rewind's source in [docs/index.html](docs/index.html). Final graphics are in progress.
+![Dubai Metro Rewind 2026: seven carousel cards](output/rewind_cards/overview.png)
+
+> All current numbers are in [output/rewind_2026_numbers.md](output/rewind_2026_numbers.md), with the CSVs behind them in `data/processed/2026/`. Charts are in `output/charts/`, the Rewind cards and carousel PDF in `output/rewind_cards/`, and the interactive Rewind's source in [docs/index.html](docs/index.html).
 
 ## Question
 What are the peak hours by station, weekday vs weekend, and Red vs Green Line, and how does 2026 compare with 2025?
@@ -33,7 +35,7 @@ What are the peak hours by station, weekday vs weekend, and Red vs Green Line, a
 3. **Load the official tables** (`scripts/10_official.py`). Interchange stations (BurJuman, Union) are listed once per line, so station totals add both lines. Footnote stars in station names (`ADCB**`, `DMCC ***`) are removed; their footnote text is not in the files.
 4. **Check tap vs official for August** (`scripts/14_august_check.py`): month total and station by station. The tap data still uses six older station names (e.g. Jabal Ali = National Paints), mapped by line and volume.
 5. **Compute the numbers** (`scripts/12_rewind_numbers.py`) → `output/rewind_2026_numbers.md`. **Every figure below comes from that file.**
-6. **Make the graphics** from the same files: draft charts (`scripts/15_draft_charts.py` → `output/drafts/`), Rewind cards and the carousel PDF (`scripts/16_rewind_cards.py` → `output/rewind_cards/`), and the interactive Rewind (`scripts/17_build_web.py` → `docs/index.html`, from `scripts/templates/rewind.html`).
+6. **Make the graphics** from the same files: analysis charts (`scripts/15_charts.py` → `output/charts/`), Rewind cards and the carousel PDF (`scripts/16_rewind_cards.py` → `output/rewind_cards/`, rendered as HTML with headless Edge or Chrome), and the interactive Rewind (`scripts/17_build_web.py` → `docs/index.html`, from `scripts/templates/rewind.html`).
 
 **How the sources are used:** official tables give **totals and rankings**; tap data gives **hours, weekday/weekend patterns and station "personalities"** (shares, not totals).
 
@@ -49,14 +51,24 @@ What are the peak hours by station, weekday vs weekend, and Red vs Green Line, a
   - Jun **−5.6%**, Jul **−6.2%**, Aug **−7.7%**
 
   In 2024 and 2025, March was in line with February (24,240,992 and 24,653,125 trips). In 2026 it fell to 20,883,181. The data doesn't explain the drop, so no cause is claimed here. Full table: `data/processed/2026/official_monthly_by_year.csv`.
+
+  ![Monthly boarding trips 2024, 2025 and 2026](output/charts/02_monthly_2024_2025_2026.png)
 - **Busiest stations:** BurJuman 11,198,697 (6.25%), Al Rigga 8,524,924, Union 8,455,595, Mall of the Emirates 6,746,223, Business Bay 6,568,867.
 - **Quietest stations:** Jumeirah Golf Estates 247,483, Energy 353,350, National Paints 398,473.
 - **Biggest change vs Jan–Aug 2025:** EXPO +23.5% and Life Pharmacy +10.0% grew most; Airport Terminal 1 −26.0% and Burj Khalifa/Dubai Mall −15.9% fell most.
 
+![Top 10 stations, Jan–Aug 2026](output/charts/03_top10_stations.png)
+
+![Biggest movers vs 2025](output/charts/06_movers_vs_2025.png)
+
 ### When it's busiest: tap data, 53 complete days (2 Aug – 28 Nov 2026, 30,831,514 check-ins)
 1. **18:00 is the busiest hour** on both weekdays (10.3% of check-ins) and weekends (8.7%).
 2. **The morning peak is mostly weekday traffic:** 07:00–09:59 is 20.9% of weekday check-ins vs 14.1% at weekends. The evening window (17:00–19:59) is similar on both: 27.2% vs 25.0%.
+
+   ![Share of check-ins by hour, weekday vs weekend](output/charts/01_hourly_weekday_weekend.png)
 3. **Red vs Green:** Red carries 67.9% of check-ins. Both lines peak at 18:00, and Red's weekday peak is sharper (10.8% vs 9.4%).
+
+   ![Red vs Green Line, weekday check-ins by hour](output/charts/04_red_vs_green_weekday.png)
 4. **Weekdays are busier:** 609,428 check-ins per weekday vs 511,550 per weekend day. Wednesday is the busiest day (620,189/day over 9 days) and Sunday the quietest (470,738/day over 8 days).
 5. **Station personalities** (all 53 stations have ≥ 20,000 check-ins in the sample):
 
@@ -67,6 +79,8 @@ What are the peak hours by station, weekday vs weekend, and Red vs Green Line, a
 | Weekend warrior | Danube | 1.58× weekend vs weekday check-ins per day |
 | 9-to-5 | Jabal Ali | 0.47× weekend vs weekday per day |
 | One-hour wonder | UAE Exchange | 25.4% of weekday check-ins at 17:00 |
+
+![Each award winner compared with the whole network](output/charts/05_station_awards_vs_network.png)
 
 ### Validation
 - **Official tables vs the press:** adding both lines' figures gives BurJuman 8,409,807 and Union 6,493,837 boarding trips for Jan–Jun 2026. These match the 8.4M and 6.5M reported by Khaleej Times for H1 2026.
@@ -84,6 +98,8 @@ What are the peak hours by station, weekday vs weekend, and Red vs Green Line, a
 | Drop missing/bad values | 33,945,619 | 21 | Missing or cut-off station name, missing line, or unparseable time |
 | De-duplicate | 31,084,745 | 2,860,874 | Chunks repeated across files; 17 Sep loaded twice |
 | Drop partial days | **30,831,514** | 253,231 | 21 Aug, 22 Aug, 12 Sep, 18 Sep, 10 Oct, 31 Oct, 14 Nov, 17 Nov, 22 Nov, 24 Nov |
+
+![Rows left after each cleaning step](output/charts/07_data_cleaning_steps.png)
 
 The steps reconcile: weekday (23,158,263) + weekend (7,673,251) = 30,831,514. Full details (raw-file problems and fixes, de-duplication by day, official-table checks) are in [DATA_QUALITY.md](DATA_QUALITY.md).
 
@@ -108,8 +124,8 @@ python scripts/11_tap_build.py
 python scripts/12_rewind_numbers.py
 python scripts/13_dq_details.py                                  # de-duplication by day, for DATA_QUALITY.md
 python scripts/14_august_check.py                                # August tap vs official, total and per station
-python scripts/15_draft_charts.py                                # draft charts
-python scripts/16_rewind_cards.py                                # Rewind cards + carousel PDF
+python scripts/15_charts.py                                      # analysis charts
+python scripts/16_rewind_cards.py                                # Rewind cards + carousel PDF (needs Edge or Chrome, and internet for fonts)
 python scripts/17_build_web.py                                   # interactive Rewind (docs/index.html)
 ```
 Tested with Python 3.13 (Anaconda) and DuckDB 2.0.1 on Windows 11. Allow ~45 GB of disk space for raw and split files.
