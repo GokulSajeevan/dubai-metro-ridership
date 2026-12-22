@@ -68,21 +68,29 @@ HEAD = """<!DOCTYPE html><html><head><meta charset="utf-8">
 <style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
 body{background:#0d0f14;color:#f0e9dc;font-family:'Space Grotesk',sans-serif;position:relative}.a{position:absolute}
 .t{font-family:'Big Shoulders Display';font-weight:900;text-transform:uppercase;line-height:.8;letter-spacing:-.01em}
-.s{font-size:15px;letter-spacing:.1em;text-transform:uppercase;line-height:1.4}.grey{color:#f0e9dc88}.blue{color:#3d7bff}</style></head><body>"""
+.s{font-size:20px;letter-spacing:.08em;text-transform:uppercase;line-height:1.35}.grey{color:#f0e9dcbb}.blue{color:#3d7bff}</style></head><body>"""
 
 
 def card(page, kicker, title, hero, caption, stops, line_note, facts, quip, src, note="", big_i=None, hero_size=300):
     n = len(stops)
     big_i = n - 1 if big_i is None else big_i
     xs = [100 + i * (880 / (n - 1)) for i in range(n)]
+    def lab2(lab, x, y):  # station names wrap onto two lines so neighbours don't collide
+        w = lab.upper().replace("/", "/ ").split()
+        if len(" ".join(w)) <= 11 or len(w) == 1:
+            return f'<tspan x="{x:.0f}" y="{y}">{" ".join(w).replace("/ ", "/")}</tspan>'
+        k = min(range(1, len(w)), key=lambda j: abs(len(" ".join(w[:j])) - len(" ".join(w[j:]))))
+        a, b = (" ".join(w[:k]).replace("/ ", "/"), " ".join(w[k:]).replace("/ ", "/"))
+        return f'<tspan x="{x:.0f}" y="{y}">{a}</tspan><tspan x="{x:.0f}" y="{y + 19}">{b}</tspan>'
+
     dots = "".join(
         f'<circle cx="{x:.0f}" cy="40" r="{22 if i == big_i else 13}" fill="#0d0f14" stroke="#f0e9dc" stroke-width="{9 if i == big_i else 6}"/>'
         f'<text x="{x:.0f}" y="{102 if i == big_i else 92}" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="{34 if i == big_i else 26}" fill="#f0e9dc">{v}</text>'
-        f'<text x="{x:.0f}" y="{124 if i == big_i else 114}" text-anchor="middle" font-size="11.5" letter-spacing="1.2" fill="#f0e9dc99">{lab.upper()}</text>'
+        f'<text text-anchor="middle" font-size="15.5" letter-spacing="0.8" fill="#f0e9dccc">{lab2(lab, x, 128 if i == big_i else 118)}</text>'
         for i, ((lab, v), x) in enumerate(zip(stops, xs)))
     fx = "".join(
         f'<div style="flex:1;padding:0 24px;border-left:2px solid #1450b4"><div class="t" style="font-size:62px">{a}</div>'
-        f'<div class="s grey" style="margin-top:10px;font-size:12.5px">{b}</div></div>' for a, b in facts)
+        f'<div class="s grey" style="margin-top:10px;font-size:16px">{b}</div></div>' for a, b in facts)
     nt = f'{note}<br>' if note else ""
     return HEAD + f"""
 <div class="a s" style="top:60px;left:80px;font-weight:700">Dubai Metro Rewind · 2026 so far</div>
@@ -92,12 +100,12 @@ def card(page, kicker, title, hero, caption, stops, line_note, facts, quip, src,
 <div class="a t" style="top:200px;left:76px;font-size:96px">{title}</div>
 <div class="a t" style="top:310px;left:66px;font-size:{int(hero_size*1.2)}px">{hero}</div>
 <div class="a" style="top:650px;left:80px;width:800px;font-size:30px;font-weight:300;line-height:1.3">{caption}</div>
-<svg class="a" style="top:770px;left:0" width="1080" height="140" font-family="Space Grotesk">
+<svg class="a" style="top:770px;left:0" width="1080" height="160" font-family="Space Grotesk">
  <line x1="0" y1="40" x2="1080" y2="40" stroke="#1450b4" stroke-width="22"/>{dots}</svg>
-<div class="a s grey" style="top:915px;left:80px;font-size:11.5px">{line_note}</div>
-<div class="a" style="top:975px;left:56px;right:80px;display:flex">{fx}</div>
-<div class="a" style="top:1140px;left:80px;font-size:22px;color:#f0e9dcbb">{quip}</div>
-<div class="a grey" style="bottom:40px;left:80px;right:80px;font-size:12.5px;line-height:1.6">{nt}<b style="color:#f0e9dc">{REPO_URL}</b><br>{src}<br>{DIS}</div>
+<div class="a s grey" style="top:935px;left:80px;font-size:16px">{line_note}</div>
+<div class="a" style="top:985px;left:56px;right:80px;display:flex">{fx}</div>
+<div class="a" style="top:1125px;left:80px;font-size:26px;color:#f0e9dcdd">{quip}</div>
+<div class="a grey" style="bottom:36px;left:80px;right:80px;font-size:15.5px;line-height:1.45">{nt}<b style="color:#f0e9dc">{REPO_URL}</b><br>{src}<br>{DIS}</div>
 </body></html>"""
 
 
