@@ -180,7 +180,7 @@ with tempfile.TemporaryDirectory() as tmp:
     for name, html in cards.items():
         f = Path(tmp) / f"{name}.html"
         f.write_text(tidy(html), encoding="utf-8")
-        subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
+        subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=2",
                         "--window-size=1080,1350", "--virtual-time-budget=8000", f"--screenshot={OUT / (name + '.png')}",
                         f.as_uri()], capture_output=True, check=True)
         print("wrote", name + ".png")
@@ -188,7 +188,7 @@ with tempfile.TemporaryDirectory() as tmp:
 # LinkedIn carousels are uploaded as a PDF document: one page per card, in order
 pages = [Image.open(OUT / f"{n}.png").convert("RGB") for n in cards]
 pdf = OUT / "dubai_metro_rewind_2026_so_far.pdf"
-pages[0].save(pdf, save_all=True, append_images=pages[1:], resolution=150)
+pages[0].save(pdf, save_all=True, append_images=pages[1:], resolution=300)
 print("wrote", pdf.name, f"({len(pages)} pages)")
 
 # One-row strip of all cards, used at the top of the README
