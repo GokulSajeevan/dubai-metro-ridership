@@ -70,4 +70,17 @@ tpl = (ROOT / "scripts" / "templates" / "rewind.html").read_text(encoding="utf-8
 html = tpl.replace("/*DATA*/null", json.dumps(DATA, ensure_ascii=False).replace("Burjuman", "BurJuman").replace("Khalifa/ Dubai", "Khalifa/Dubai"))
 out = ROOT / "docs" / "index.html"
 out.write_text(html, encoding="utf-8")
+
+# Link-preview image (1200x627) for LinkedIn and other sites: the first four Rewind cards on the page background
+from PIL import Image  # noqa: E402
+cards = sorted((ROOT / "output" / "rewind_cards").glob("0[1-4]_*.png"))
+prev = Image.new("RGB", (1200, 627), "#0d0f14")
+w, h, gap = 270, 337, 20
+x0 = (1200 - 4 * w - 3 * gap) // 2
+for i, c in enumerate(cards):
+    x, y = x0 + i * (w + gap), (627 - h) // 2
+    prev.paste("#3a4050", (x - 2, y - 2, x + w + 2, y + h + 2))  # thin frame so the cards stand apart
+    prev.paste(Image.open(c).convert("RGB").resize((w, h), Image.LANCZOS), (x, y))
+prev.save(ROOT / "docs" / "preview.png")
+print("wrote docs/preview.png")
 print("wrote", out.relative_to(ROOT), f"({len(stations)} stations)")
